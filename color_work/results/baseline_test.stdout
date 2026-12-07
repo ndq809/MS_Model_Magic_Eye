@@ -1,0 +1,68 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Building taxonomy …
+  Scanned 257005 items
+  Single-label: gender=5 cat=4 sub=49 type=122
+  Multi-label:  color=23 neck=12 sleeve=5 pattern=11
+  Hierarchy: cat→sub pairs=49  sub→type pairs=131
+  Scores loaded: type=122 neck=12 sleeve=5 color=23
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 4741.86it/s]
+{
+ "n": 12808,
+ "dom_acc": 0.7139,
+ "dom_in_primary": 0.7467,
+ "merged_dom_acc": 0.7355,
+ "macro_recall": 0.5024,
+ "per_class_recall": {
+  "beige": 0.425,
+  "black": 0.833,
+  "blue": 0.642,
+  "brown": 0.355,
+  "burgundy": 0.75,
+  "coral": 0.125,
+  "cream": 0.0,
+  "gold": 0.859,
+  "green": 0.611,
+  "grey": 0.665,
+  "indigo": 0.289,
+  "khaki": 0.246,
+  "multicolor": 0.381,
+  "navy": 0.732,
+  "olive": 0.0,
+  "orange": 0.622,
+  "pink": 0.63,
+  "purple": 0.5,
+  "red": 0.687,
+  "silver": 0.723,
+  "tan": 0.242,
+  "teal": 0.222,
+  "white": 0.805,
+  "yellow": 0.714
+ },
+ "top_confusions": [
+  "cream->white:276",
+  "black->white:180",
+  "grey->black:132",
+  "black->gold:131",
+  "black->multicolor:112",
+  "blue->tan:94",
+  "black->navy:87",
+  "black->grey:75",
+  "black->silver:69",
+  "white->black:65",
+  "black->red:65",
+  "grey->white:57",
+  "indigo->blue:56",
+  "white->multicolor:49",
+  "navy->black:48"
+ ],
+ "secs": 201,
+ "rw_acc_merged": 0.8298
+}
+RW MISS color_eval/bear_tank.png ['cream', 'beige'] [('blue', 0.943), ('multicolor', 0.623), ('beige', 0.568)]
+RW MISS wardrobe_sample/IMG_0284.JPG ['grey'] [('white', 0.884), ('navy', 0.693), ('grey', 0.47)]
+RW MISS wardrobe_sample/IMG_0285.JPG ['grey', 'olive', 'khaki'] [('brown', 0.712), ('grey', 0.609), ('olive', 0.563)]
+RW MISS wardrobe_sample/IMG_0294.JPG ['blue'] [('indigo', 0.805), ('blue', 0.773), ('white', 0.489)]
+RW MISS wardrobe_sample/IMG_0302.JPG ['black'] [('navy', 0.639), ('black', 0.616), ('beige', 0.122)]
+RW MISS wardrobe_sample/IMG_0312_bk.JPG ['orange'] [('white', 0.915), ('blue', 0.666), ('orange', 0.578)]
+RW MISS wardrobe_sample/IMG_0314.JPG ['black', 'navy'] [('grey', 0.722), ('black', 0.646), ('silver', 0.616)]
+RW MISS wardrobe_sample/IMG_0327.JPG ['black'] [('navy', 0.87), ('black', 0.834), ('gold', 0.182)]

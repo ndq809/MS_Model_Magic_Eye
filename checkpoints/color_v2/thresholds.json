@@ -1,0 +1,30 @@
+{
+ "presence": {
+  "beige": 0.62,
+  "black": 0.44,
+  "blue": 0.54,
+  "brown": 0.64,
+  "burgundy": 0.9,
+  "coral": 0.8,
+  "cream": 0.62,
+  "gold": 0.76,
+  "green": 0.7,
+  "grey": 0.56,
+  "indigo": 0.7,
+  "khaki": 0.76,
+  "multicolor": 0.8,
+  "navy": 0.48,
+  "olive": 0.52,
+  "orange": 0.72,
+  "pink": 0.76,
+  "purple": 0.74,
+  "red": 0.66,
+  "silver": 0.66,
+  "tan": 0.78,
+  "teal": 0.8,
+  "white": 0.6,
+  "yellow": 0.68
+ },
+ "min_extra_confidence": 0.0,
+ "_doc": "per-colour sigmoid thresholds for extra (non-dominant) colours, tuned on the val split by evaluate_color.py (F-beta 0.7)"
+}

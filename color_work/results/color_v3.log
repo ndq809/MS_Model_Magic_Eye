@@ -1,0 +1,47 @@
+[10:23:21] run=color_v3 train=230644 val=4000 args={'index': 'color_work/color_index.json', 'out_dir': 'checkpoints/color_v3', 'run_name': 'color_v3', 'init': 'phase2', 'phase2_ckpt': 'checkpoints/phase2/best.pt', 'epochs': 2.0, 'max_steps': 3000, 'batch_size': 48, 'workers': 4, 'unfreeze_layers': 6, 'backbone_lr': 1e-05, 'layer_decay': 0.8, 'head_lr': 0.0002, 'weight_decay': 0.05, 'warmup_steps': 150, 'label_smoothing': 0.05, 'class_weight_power': 0.4, 'presence_weight': 0.5, 'bg_aug_prob': 0.25, 'capture_sim_prob': 0.6, 'garment_only_prob': 0.75, 'exposure_range': [0.75, 1.02], 'warm_range': [-0.04, 0.05], 'bg_style': 'studio', 'init_from': 'checkpoints/color/best.pt', 'eval_every': 1000, 'eval_limit': 4000, 'seed': 42, 'resume': ''}
+[10:23:23] weights initialised from ColorNet checkpoint checkpoints/color/best.pt (step 3000)
+[10:23:23] class weights: beige=1.75, black=0.51, blue=1.09, brown=2.21, burgundy=2.80, coral=6.76, cream=1.54, gold=2.33, green=1.66, grey=1.01, indigo=1.94, khaki=3.20, multicolor=4.04, navy=1.01, olive=3.30, orange=3.38, pink=1.52, purple=2.95, red=1.68, silver=1.97, tan=2.51, teal=6.10, white=0.89, yellow=3.05
+[10:23:25] steps/epoch=4805 total_steps=3000 eval_every=1000
+[10:25:47] step 100/3000 loss=1.1885 train_acc=0.8798 lr_head=1.33e-04 1.425s/step eta=69min
+[10:27:52] step 200/3000 loss=1.0966 train_acc=0.8958 lr_head=2.00e-04 1.339s/step eta=62min
+[10:29:58] step 300/3000 loss=1.0565 train_acc=0.9148 lr_head=1.99e-04 1.309s/step eta=59min
+[10:32:03] step 400/3000 loss=1.0830 train_acc=0.9010 lr_head=1.96e-04 1.295s/step eta=56min
+[10:34:08] step 500/3000 loss=1.0912 train_acc=0.8950 lr_head=1.93e-04 1.287s/step eta=54min
+[10:36:13] step 600/3000 loss=1.0522 train_acc=0.9119 lr_head=1.88e-04 1.281s/step eta=51min
+[10:38:19] step 700/3000 loss=1.0601 train_acc=0.9127 lr_head=1.83e-04 1.277s/step eta=49min
+[10:40:24] step 800/3000 loss=1.0744 train_acc=0.9054 lr_head=1.76e-04 1.274s/step eta=47min
+[10:42:29] step 900/3000 loss=1.0603 train_acc=0.9088 lr_head=1.68e-04 1.272s/step eta=45min
+[10:44:34] step 1000/3000 loss=1.0594 train_acc=0.9077 lr_head=1.60e-04 1.270s/step eta=42min
+[10:46:53] EVAL {"step": 1000, "val_dom_acc": 0.8815, "val_in_primary": 0.8932, "val_macro_recall": 0.791, "rw_raw": 0.9574, "rw_nobg": 0.9149, "score": 1.0793}
+[10:46:53]   confusions: ['black->grey:40', 'white->cream:36', 'indigo->blue:28', 'navy->black:24', 'grey->black:20', 'blue->navy:15', 'blue->indigo:15', 'black->navy:13', 'navy->blue:12', 'cream->white:12']
+[10:46:53]   rw_nobg misses: [('IMG_0284', 'grey', 'white'), ('IMG_0292', 'white', 'grey'), ('IMG_0294', 'blue', 'indigo'), ('IMG_0304', 'grey', 'green')]
+[10:46:54]   ★ new best score=1.0793
+[10:48:58] step 1100/3000 loss=1.0690 train_acc=0.9075 lr_head=1.51e-04 1.394s/step eta=44min
+[10:51:03] step 1200/3000 loss=1.0797 train_acc=0.9065 lr_head=1.41e-04 1.382s/step eta=41min
+[10:53:09] step 1300/3000 loss=1.0492 train_acc=0.9154 lr_head=1.31e-04 1.373s/step eta=39min
+[10:55:18] step 1400/3000 loss=1.0483 train_acc=0.9081 lr_head=1.21e-04 1.367s/step eta=36min
+[10:57:24] step 1500/3000 loss=1.0691 train_acc=0.9058 lr_head=1.10e-04 1.360s/step eta=34min
+[10:59:32] step 1600/3000 loss=1.1026 train_acc=0.9004 lr_head=9.94e-05 1.354s/step eta=32min
+[11:01:36] step 1700/3000 loss=1.0744 train_acc=0.9117 lr_head=8.86e-05 1.348s/step eta=29min
+[11:03:42] step 1800/3000 loss=1.0685 train_acc=0.9110 lr_head=7.80e-05 1.343s/step eta=27min
+[11:05:49] step 1900/3000 loss=1.0803 train_acc=0.9069 lr_head=6.77e-05 1.339s/step eta=25min
+[11:07:54] step 2000/3000 loss=1.0780 train_acc=0.9119 lr_head=5.78e-05 1.335s/step eta=22min
+[11:10:07] EVAL {"step": 2000, "val_dom_acc": 0.886, "val_in_primary": 0.8975, "val_macro_recall": 0.8112, "rw_raw": 0.9574, "rw_nobg": 0.9149, "score": 1.0888}
+[11:10:07]   confusions: ['black->grey:36', 'white->cream:30', 'navy->black:26', 'indigo->blue:21', 'blue->navy:21', 'grey->black:20', 'black->navy:18', 'cream->white:13', 'blue->indigo:11', 'white->black:11']
+[11:10:07]   rw_nobg misses: [('IMG_0284', 'grey', 'white'), ('IMG_0292', 'white', 'grey'), ('IMG_0294', 'blue', 'indigo'), ('IMG_0304', 'grey', 'green')]
+[11:10:08]   ★ new best score=1.0888
+[11:12:13] step 2100/3000 loss=1.0792 train_acc=0.9035 lr_head=4.85e-05 1.394s/step eta=21min
+[11:14:18] step 2200/3000 loss=1.0940 train_acc=0.8942 lr_head=3.98e-05 1.388s/step eta=19min
+[11:16:23] step 2300/3000 loss=1.1300 train_acc=0.8969 lr_head=3.18e-05 1.382s/step eta=16min
+[11:18:28] step 2400/3000 loss=1.0747 train_acc=0.8977 lr_head=2.47e-05 1.377s/step eta=14min
+[11:20:34] step 2500/3000 loss=1.0963 train_acc=0.8988 lr_head=1.86e-05 1.372s/step eta=11min
+[11:22:39] step 2600/3000 loss=1.1117 train_acc=0.8983 lr_head=1.34e-05 1.367s/step eta=9min
+[11:24:44] step 2700/3000 loss=1.1368 train_acc=0.8865 lr_head=9.35e-06 1.363s/step eta=7min
+[11:26:49] step 2800/3000 loss=1.1231 train_acc=0.8958 lr_head=6.40e-06 1.359s/step eta=5min
+[11:28:54] step 2900/3000 loss=1.1336 train_acc=0.8908 lr_head=4.61e-06 1.355s/step eta=2min
+[11:31:00] step 3000/3000 loss=1.1165 train_acc=0.8963 lr_head=4.00e-06 1.352s/step eta=0min
+[11:32:58] EVAL {"step": 3000, "val_dom_acc": 0.8885, "val_in_primary": 0.8998, "val_macro_recall": 0.8088, "rw_raw": 0.9787, "rw_nobg": 0.9149, "score": 1.0907}
+[11:32:58]   confusions: ['black->grey:36', 'white->cream:25', 'indigo->blue:23', 'navy->black:22', 'blue->navy:22', 'black->navy:21', 'grey->black:19', 'cream->white:14', 'navy->blue:12', 'blue->indigo:9']
+[11:32:58]   rw_nobg misses: [('IMG_0284', 'grey', 'white'), ('IMG_0292', 'white', 'grey'), ('IMG_0294', 'blue', 'indigo'), ('IMG_0304', 'grey', 'green')]
+[11:32:59]   ★ new best score=1.0907
+[11:32:59] done in 69.6 min; best score=1.0907

@@ -1,0 +1,5415 @@
+{
+ "folder": "D:/Ndq809/Projects/StylistAI_UI_UX/StylistAI_Backend/uploads/1826beac-a16a-4698-83b2-c29fa803bcb2/wardrobe",
+ "checkpoint": "checkpoints/color/best.pt",
+ "secs": 29,
+ "items": [
+  {
+   "n": 1,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\009d71e4-71b6-42c4-9dd8-44feac27ddc3.png",
+   "colors": [
+    {
+     "color": "brown",
+     "confidence": 97.3
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "brown",
+     97.3
+    ],
+    [
+     "burgundy",
+     0.4
+    ],
+    [
+     "coral",
+     0.4
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\0178e801-a1d7-4a86-9dc6-1ee43d90f19d.png",
+   "colors": [
+    {
+     "color": "purple",
+     "confidence": 95.3
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "purple",
+     95.3
+    ],
+    [
+     "blue",
+     0.8
+    ],
+    [
+     "teal",
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\01bb8452-f916-47c7-802e-6698a051b356.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 88.4
+    }
+   ],
+   "bg": "flat (244, 243, 243)",
+   "dominant_top3": [
+    [
+     "blue",
+     88.4
+    ],
+    [
+     "indigo",
+     1.1
+    ],
+    [
+     "coral",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\0460f63e-0d59-463b-a89a-7e2424c49163.png",
+   "colors": [
+    {
+     "color": "orange",
+     "confidence": 94.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "orange",
+     94.7
+    ],
+    [
+     "multicolor",
+     0.7
+    ],
+    [
+     "teal",
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\05267156-177a-46d4-b629-ce929a2f3143.png",
+   "colors": [
+    {
+     "color": "yellow",
+     "confidence": 97.3
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "yellow",
+     97.3
+    ],
+    [
+     "gold",
+     0.5
+    ],
+    [
+     "teal",
+     0.3
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\05528ae8-f077-43d3-9069-5aebc39de622.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 76.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "beige",
+     76.7
+    ],
+    [
+     "tan",
+     8.2
+    ],
+    [
+     "brown",
+     7.9
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\05a51567-c9b3-4f55-ba62-b0825b2dac8c.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 55.2
+    },
+    {
+     "color": "cream",
+     "confidence": 69.6
+    }
+   ],
+   "bg": "flat (217, 217, 219)",
+   "dominant_top3": [
+    [
+     "white",
+     55.2
+    ],
+    [
+     "cream",
+     33.4
+    ],
+    [
+     "coral",
+     1.3
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\07572ec1-3509-472a-bd30-e9e786f857fd.png",
+   "colors": [
+    {
+     "color": "brown",
+     "confidence": 89.3
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "brown",
+     89.3
+    ],
+    [
+     "tan",
+     1.2
+    ],
+    [
+     "coral",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\07a9a7cc-3afd-4665-9933-89ef4f85fd57.png",
+   "colors": [
+    {
+     "color": "purple",
+     "confidence": 97.9
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "purple",
+     97.9
+    ],
+    [
+     "coral",
+     0.3
+    ],
+    [
+     "teal",
+     0.3
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\0808c803-c49c-4b2b-9a38-324c2a28ca40.png",
+   "colors": [
+    {
+     "color": "purple",
+     "confidence": 96.0
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "purple",
+     96.0
+    ],
+    [
+     "coral",
+     0.5
+    ],
+    [
+     "teal",
+     0.4
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\096b37a2-35b9-4b61-b4a0-f8117c888e1f.png",
+   "colors": [
+    {
+     "color": "green",
+     "confidence": 91.8
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "green",
+     91.8
+    ],
+    [
+     "cream",
+     1.2
+    ],
+    [
+     "blue",
+     0.7
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\0a633be3-90ce-4d5b-a97f-02819718bb45.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 86.3
+    }
+   ],
+   "bg": "busy → +rembg",
+   "dominant_top3": [
+    [
+     "white",
+     86.3
+    ],
+    [
+     "coral",
+     1.5
+    ],
+    [
+     "teal",
+     1.3
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\0af22e93-935b-45cf-aab5-b503f6815d55.png",
+   "colors": [
+    {
+     "color": "red",
+     "confidence": 95.8
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "red",
+     95.8
+    ],
+    [
+     "teal",
+     0.6
+    ],
+    [
+     "coral",
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\0bc031d5-02b5-48cc-9c77-b9729373c905.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 92.0
+    }
+   ],
+   "bg": "flat (245, 245, 244)",
+   "dominant_top3": [
+    [
+     "blue",
+     92.0
+    ],
+    [
+     "teal",
+     0.9
+    ],
+    [
+     "coral",
+     0.7
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\0bd66abe-5dd1-438e-97ad-29803e8995c5.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 38.4
+    },
+    {
+     "color": "silver",
+     "confidence": 57.1
+    }
+   ],
+   "bg": "flat (213, 214, 216)",
+   "dominant_top3": [
+    [
+     "white",
+     38.4
+    ],
+    [
+     "silver",
+     22.1
+    ],
+    [
+     "cream",
+     9.3
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\0f6681af-ed12-4db0-bfc2-38a75bdf5539.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 94.5
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "beige",
+     94.5
+    ],
+    [
+     "tan",
+     0.9
+    ],
+    [
+     "gold",
+     0.7
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\1044f845-eae4-41dc-8970-af2410fe6a98.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 92.0
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     92.0
+    ],
+    [
+     "brown",
+     0.9
+    ],
+    [
+     "coral",
+     0.8
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\107e87ff-5d5a-4d2d-8ecf-d7bb1dbeb50f.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 62.5
+    },
+    {
+     "color": "cream",
+     "confidence": 61.0
+    }
+   ],
+   "bg": "busy → +rembg",
+   "dominant_top3": [
+    [
+     "beige",
+     62.5
+    ],
+    [
+     "cream",
+     18.5
+    ],
+    [
+     "white",
+     3.9
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\118f8874-a366-41ab-8618-509da8f4ab0e.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 91.5
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     91.5
+    ],
+    [
+     "white",
+     0.9
+    ],
+    [
+     "coral",
+     0.8
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\136886c8-a8d6-4648-8737-c22861d1db56.png",
+   "colors": [
+    {
+     "color": "navy",
+     "confidence": 84.4
+    },
+    {
+     "color": "white",
+     "confidence": 69.2
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "navy",
+     84.4
+    ],
+    [
+     "white",
+     2.9
+    ],
+    [
+     "blue",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\14bb514a-0c65-4898-9fbb-4d253de36ed5.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 87.1
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "white",
+     87.1
+    ],
+    [
+     "coral",
+     1.5
+    ],
+    [
+     "teal",
+     1.4
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\151809b1-8d4a-4b26-b36f-cbee5fae9625.png",
+   "colors": [
+    {
+     "color": "red",
+     "confidence": 92.9
+    }
+   ],
+   "bg": "flat (248, 247, 247)",
+   "dominant_top3": [
+    [
+     "red",
+     92.9
+    ],
+    [
+     "silver",
+     1.4
+    ],
+    [
+     "coral",
+     0.7
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\15c136d7-6728-4b14-ad93-e973ac99ea21.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 91.6
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     91.6
+    ],
+    [
+     "coral",
+     1.1
+    ],
+    [
+     "teal",
+     0.9
+    ]
+   ]
+  },
+  {
+   "n": 24,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\16489cf8-1978-4661-99b3-9bb3faa6e494.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 79.9
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     79.9
+    ],
+    [
+     "coral",
+     2.3
+    ],
+    [
+     "teal",
+     2.2
+    ]
+   ]
+  },
+  {
+   "n": 25,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\181eed48-fe88-4647-8049-7bd4b173f703.png",
+   "colors": [
+    {
+     "color": "red",
+     "confidence": 93.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "red",
+     93.7
+    ],
+    [
+     "coral",
+     0.7
+    ],
+    [
+     "teal",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 26,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\1a1ccc39-7b3a-4e2a-9fbb-a04373f52a41.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 85.9
+    }
+   ],
+   "bg": "flat (213, 213, 215)",
+   "dominant_top3": [
+    [
+     "white",
+     85.9
+    ],
+    [
+     "cream",
+     2.8
+    ],
+    [
+     "teal",
+     1.2
+    ]
+   ]
+  },
+  {
+   "n": 27,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\1b7a4ae0-4d3c-46a2-b463-f559cb8cb5aa.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 59.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     59.7
+    ],
+    [
+     "silver",
+     7.3
+    ],
+    [
+     "gold",
+     4.1
+    ]
+   ]
+  },
+  {
+   "n": 28,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\1c1e4c3c-bbb0-40ec-b6dd-4a21aa696300.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 92.8
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     92.8
+    ],
+    [
+     "teal",
+     0.8
+    ],
+    [
+     "coral",
+     0.7
+    ]
+   ]
+  },
+  {
+   "n": 29,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\1c24e23d-2e7c-4e3c-b2e6-3d292349a097.png",
+   "colors": [
+    {
+     "color": "navy",
+     "confidence": 85.5
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "navy",
+     85.5
+    ],
+    [
+     "khaki",
+     1.6
+    ],
+    [
+     "teal",
+     1.4
+    ]
+   ]
+  },
+  {
+   "n": 30,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\1f705800-aaee-4fe6-8e1d-74237f000dfa.png",
+   "colors": [
+    {
+     "color": "red",
+     "confidence": 89.2
+    }
+   ],
+   "bg": "flat (253, 255, 254)",
+   "dominant_top3": [
+    [
+     "red",
+     89.2
+    ],
+    [
+     "coral",
+     1.2
+    ],
+    [
+     "teal",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 31,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\209b1a35-da7c-42bb-80ec-c3a047346893.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 83.7
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "white",
+     83.7
+    ],
+    [
+     "coral",
+     1.5
+    ],
+    [
+     "teal",
+     1.5
+    ]
+   ]
+  },
+  {
+   "n": 32,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\237e9faf-ce70-44c0-92e8-e36ac036ae4e.png",
+   "colors": [
+    {
+     "color": "red",
+     "confidence": 88.4
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "red",
+     88.4
+    ],
+    [
+     "pink",
+     1.2
+    ],
+    [
+     "coral",
+     1.2
+    ]
+   ]
+  },
+  {
+   "n": 33,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\26282de8-e329-4a52-9436-63cf7458d6f9.png",
+   "colors": [
+    {
+     "color": "orange",
+     "confidence": 95.2
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "orange",
+     95.2
+    ],
+    [
+     "red",
+     1.5
+    ],
+    [
+     "tan",
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 34,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\267d375e-18f9-40e7-8d45-ed3851b40771.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 83.0
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     83.0
+    ],
+    [
+     "indigo",
+     6.1
+    ],
+    [
+     "coral",
+     1.2
+    ]
+   ]
+  },
+  {
+   "n": 35,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\280c6441-29d9-40b1-a9ae-737bcfee5888.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 75.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     75.7
+    ],
+    [
+     "indigo",
+     12.6
+    ],
+    [
+     "coral",
+     1.2
+    ]
+   ]
+  },
+  {
+   "n": 36,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\2f5dc383-ac82-4828-8bf3-910490429ead.png",
+   "colors": [
+    {
+     "color": "orange",
+     "confidence": 22.9
+    },
+    {
+     "color": "cream",
+     "confidence": 72.3
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "orange",
+     22.9
+    ],
+    [
+     "cream",
+     14.1
+    ],
+    [
+     "red",
+     12.5
+    ]
+   ]
+  },
+  {
+   "n": 37,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\308660ef-d905-45eb-9532-97c38d96ee44.png",
+   "colors": [
+    {
+     "color": "navy",
+     "confidence": 84.0
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "navy",
+     84.0
+    ],
+    [
+     "blue",
+     4.7
+    ],
+    [
+     "indigo",
+     1.4
+    ]
+   ]
+  },
+  {
+   "n": 38,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\315a2a34-73c9-4fe7-afa2-b263755753a6.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 95.6
+    },
+    {
+     "color": "white",
+     "confidence": 72.1
+    }
+   ],
+   "bg": "flat (244, 244, 243)",
+   "dominant_top3": [
+    [
+     "blue",
+     95.6
+    ],
+    [
+     "white",
+     0.9
+    ],
+    [
+     "coral",
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 39,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\35cfce9c-bafa-4a60-b1c8-b31f1c107298.png",
+   "colors": [
+    {
+     "color": "cream",
+     "confidence": 65.0
+    }
+   ],
+   "bg": "flat (217, 219, 221)",
+   "dominant_top3": [
+    [
+     "cream",
+     65.0
+    ],
+    [
+     "white",
+     9.8
+    ],
+    [
+     "beige",
+     7.4
+    ]
+   ]
+  },
+  {
+   "n": 40,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\366e1806-ea90-43d9-a0a5-64129de3447c.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 60.1
+    },
+    {
+     "color": "grey",
+     "confidence": 48.7
+    }
+   ],
+   "bg": "flat (244, 244, 243)",
+   "dominant_top3": [
+    [
+     "white",
+     60.1
+    ],
+    [
+     "cream",
+     12.3
+    ],
+    [
+     "grey",
+     11.1
+    ]
+   ]
+  },
+  {
+   "n": 41,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\38ee1d8b-29bd-48d6-a01b-2fb49653d621.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 89.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     89.7
+    ],
+    [
+     "coral",
+     1.2
+    ],
+    [
+     "teal",
+     1.2
+    ]
+   ]
+  },
+  {
+   "n": 42,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\3c6f3d8e-3b7c-4414-b964-805da13b21dd.png",
+   "colors": [
+    {
+     "color": "pink",
+     "confidence": 90.7
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "pink",
+     90.7
+    ],
+    [
+     "coral",
+     1.0
+    ],
+    [
+     "teal",
+     1.0
+    ]
+   ]
+  },
+  {
+   "n": 43,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\3db2998a-6ce6-44ba-bee3-ce572cbe7ff4.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 80.1
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     80.1
+    ],
+    [
+     "indigo",
+     10.0
+    ],
+    [
+     "coral",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 44,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\3db7af49-a615-4a71-a40c-e9c907590aad.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 77.0
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     77.0
+    ],
+    [
+     "coral",
+     2.5
+    ],
+    [
+     "teal",
+     2.3
+    ]
+   ]
+  },
+  {
+   "n": 45,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\3e389a4b-02c6-404b-9faa-5104693a7624.png",
+   "colors": [
+    {
+     "color": "green",
+     "confidence": 87.0
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "green",
+     87.0
+    ],
+    [
+     "coral",
+     1.5
+    ],
+    [
+     "silver",
+     1.2
+    ]
+   ]
+  },
+  {
+   "n": 46,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\3f2540a5-694b-4420-bcd8-93e0988e5765.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 24.1
+    },
+    {
+     "color": "pink",
+     "confidence": 83.6
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "blue",
+     24.1
+    ],
+    [
+     "pink",
+     16.5
+    ],
+    [
+     "multicolor",
+     12.3
+    ]
+   ]
+  },
+  {
+   "n": 47,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\3f2a5398-d9c5-45f6-bd82-127076221c0a.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 83.7
+    },
+    {
+     "color": "khaki",
+     "confidence": 64.5
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "beige",
+     83.7
+    ],
+    [
+     "khaki",
+     11.9
+    ],
+    [
+     "tan",
+     1.5
+    ]
+   ]
+  },
+  {
+   "n": 48,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\3fe9b11e-4fa2-46c5-a27f-ca2c5e324740.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 76.5
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     76.5
+    ],
+    [
+     "indigo",
+     9.6
+    ],
+    [
+     "coral",
+     1.4
+    ]
+   ]
+  },
+  {
+   "n": 49,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\40dbcf86-ba72-4812-afba-13ee8e7b575d.png",
+   "colors": [
+    {
+     "color": "green",
+     "confidence": 96.6
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "green",
+     96.6
+    ],
+    [
+     "coral",
+     0.5
+    ],
+    [
+     "teal",
+     0.4
+    ]
+   ]
+  },
+  {
+   "n": 50,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\4146378e-97f5-4ea4-ae12-648c2d4902fb.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 86.3
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     86.3
+    ],
+    [
+     "indigo",
+     4.2
+    ],
+    [
+     "coral",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 51,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\4310bb91-6901-472f-bb24-318d94fd529e.png",
+   "colors": [
+    {
+     "color": "grey",
+     "confidence": 70.1
+    }
+   ],
+   "bg": "flat (244, 244, 243)",
+   "dominant_top3": [
+    [
+     "grey",
+     70.1
+    ],
+    [
+     "black",
+     6.3
+    ],
+    [
+     "white",
+     4.5
+    ]
+   ]
+  },
+  {
+   "n": 52,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\438f3f4c-07d1-4994-9f82-f665b4fd7a61.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 76.7
+    }
+   ],
+   "bg": "flat (245, 245, 244)",
+   "dominant_top3": [
+    [
+     "blue",
+     76.7
+    ],
+    [
+     "indigo",
+     11.6
+    ],
+    [
+     "navy",
+     1.6
+    ]
+   ]
+  },
+  {
+   "n": 53,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\4394ccec-c3a6-441e-80be-13ecc2af571d.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 42.5
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "beige",
+     42.5
+    ],
+    [
+     "tan",
+     16.1
+    ],
+    [
+     "gold",
+     9.1
+    ]
+   ]
+  },
+  {
+   "n": 54,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\43ad7471-715d-4add-aa91-091871484f67.png",
+   "colors": [
+    {
+     "color": "navy",
+     "confidence": 47.5
+    },
+    {
+     "color": "blue",
+     "confidence": 71.4
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "navy",
+     47.5
+    ],
+    [
+     "blue",
+     37.3
+    ],
+    [
+     "indigo",
+     4.6
+    ]
+   ]
+  },
+  {
+   "n": 55,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\444f97df-9c33-444f-b875-d84cd13b1846.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 45.9
+    },
+    {
+     "color": "silver",
+     "confidence": 75.3
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "white",
+     45.9
+    ],
+    [
+     "silver",
+     41.8
+    ],
+    [
+     "multicolor",
+     1.5
+    ]
+   ]
+  },
+  {
+   "n": 56,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\45fc37cb-dd1e-43c6-8994-a81571a498db.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 78.4
+    }
+   ],
+   "bg": "flat (220, 221, 223)",
+   "dominant_top3": [
+    [
+     "white",
+     78.4
+    ],
+    [
+     "cream",
+     6.2
+    ],
+    [
+     "silver",
+     2.6
+    ]
+   ]
+  },
+  {
+   "n": 57,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\47551607-9867-4871-a7fa-3936d659c917.png",
+   "colors": [
+    {
+     "color": "pink",
+     "confidence": 93.7
+    }
+   ],
+   "bg": "flat (254, 253, 254)",
+   "dominant_top3": [
+    [
+     "pink",
+     93.7
+    ],
+    [
+     "teal",
+     0.7
+    ],
+    [
+     "coral",
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 58,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\489af177-23b1-4cf9-b15a-d07af08a4828.png",
+   "colors": [
+    {
+     "color": "pink",
+     "confidence": 89.8
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "pink",
+     89.8
+    ],
+    [
+     "teal",
+     1.1
+    ],
+    [
+     "coral",
+     1.0
+    ]
+   ]
+  },
+  {
+   "n": 59,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\48c027a0-261b-4054-9aec-d9342200412b.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 94.6
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     94.6
+    ],
+    [
+     "coral",
+     0.6
+    ],
+    [
+     "teal",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 60,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\4a3681d6-9b10-44d2-8402-4d13c46a643b.png",
+   "colors": [
+    {
+     "color": "navy",
+     "confidence": 68.6
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "navy",
+     68.6
+    ],
+    [
+     "blue",
+     22.2
+    ],
+    [
+     "coral",
+     1.2
+    ]
+   ]
+  },
+  {
+   "n": 61,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\4a373f08-146a-4233-8e02-bcb505f5133b.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 91.8
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     91.8
+    ],
+    [
+     "silver",
+     1.7
+    ],
+    [
+     "coral",
+     0.8
+    ]
+   ]
+  },
+  {
+   "n": 62,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\4a61d14d-118f-41aa-bdb1-596719d7b006.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 89.8
+    }
+   ],
+   "bg": "flat (246, 245, 245)",
+   "dominant_top3": [
+    [
+     "blue",
+     89.8
+    ],
+    [
+     "indigo",
+     1.6
+    ],
+    [
+     "coral",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 63,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\4afe9b0a-0121-4e84-8203-69c4a8469480.png",
+   "colors": [
+    {
+     "color": "cream",
+     "confidence": 72.0
+    }
+   ],
+   "bg": "flat (246, 245, 245)",
+   "dominant_top3": [
+    [
+     "cream",
+     72.0
+    ],
+    [
+     "white",
+     15.0
+    ],
+    [
+     "beige",
+     2.9
+    ]
+   ]
+  },
+  {
+   "n": 64,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\4b16a7a8-9600-478c-9057-5d3ec5107485.png",
+   "colors": [
+    {
+     "color": "cream",
+     "confidence": 32.8
+    },
+    {
+     "color": "grey",
+     "confidence": 71.5
+    }
+   ],
+   "bg": "flat (244, 244, 243)",
+   "dominant_top3": [
+    [
+     "cream",
+     32.8
+    ],
+    [
+     "grey",
+     29.2
+    ],
+    [
+     "white",
+     22.6
+    ]
+   ]
+  },
+  {
+   "n": 65,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\4bfdce95-490a-4850-8a5a-459e4a0cf319.png",
+   "colors": [
+    {
+     "color": "burgundy",
+     "confidence": 95.6
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "burgundy",
+     95.6
+    ],
+    [
+     "red",
+     1.2
+    ],
+    [
+     "purple",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 66,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\4ffe518a-3fc3-4410-b101-8664adffa8b0.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 72.2
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "beige",
+     72.2
+    ],
+    [
+     "brown",
+     9.2
+    ],
+    [
+     "tan",
+     3.7
+    ]
+   ]
+  },
+  {
+   "n": 67,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\51523d5c-4083-4aba-9886-09f2dd25af34.png",
+   "colors": [
+    {
+     "color": "yellow",
+     "confidence": 79.6
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "yellow",
+     79.6
+    ],
+    [
+     "green",
+     11.9
+    ],
+    [
+     "coral",
+     1.6
+    ]
+   ]
+  },
+  {
+   "n": 68,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\5522bb63-9e74-44c1-9f72-45113d4124e0.png",
+   "colors": [
+    {
+     "color": "cream",
+     "confidence": 80.9
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "cream",
+     80.9
+    ],
+    [
+     "white",
+     4.0
+    ],
+    [
+     "beige",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": 69,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\55309a1e-2c75-4652-8162-0981e59f3c9e.png",
+   "colors": [
+    {
+     "color": "teal",
+     "confidence": 44.1
+    },
+    {
+     "color": "blue",
+     "confidence": 91.7
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "teal",
+     44.1
+    ],
+    [
+     "blue",
+     31.7
+    ],
+    [
+     "green",
+     3.7
+    ]
+   ]
+  },
+  {
+   "n": 70,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\57aea68a-d8eb-48e5-bbd8-7fb09da919ce.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 92.4
+    }
+   ],
+   "bg": "flat (223, 225, 229)",
+   "dominant_top3": [
+    [
+     "beige",
+     92.4
+    ],
+    [
+     "pink",
+     3.0
+    ],
+    [
+     "tan",
+     0.9
+    ]
+   ]
+  },
+  {
+   "n": 71,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\5b3cf264-89dd-4131-8386-a3c49d2e5645.png",
+   "colors": [
+    {
+     "color": "brown",
+     "confidence": 45.2
+    },
+    {
+     "color": "beige",
+     "confidence": 77.6
+    },
+    {
+     "color": "tan",
+     "confidence": 76.1
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "brown",
+     45.2
+    ],
+    [
+     "beige",
+     21.8
+    ],
+    [
+     "tan",
+     16.0
+    ]
+   ]
+  },
+  {
+   "n": 72,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\5cc01255-dfc3-4b73-b3ea-d7cf138c4135.png",
+   "colors": [
+    {
+     "color": "grey",
+     "confidence": 88.5
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "grey",
+     88.5
+    ],
+    [
+     "coral",
+     1.3
+    ],
+    [
+     "teal",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 73,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\5d69e5fb-a085-45e3-9d22-55e25f0f2d82.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 56.2
+    },
+    {
+     "color": "navy",
+     "confidence": 44.9
+    }
+   ],
+   "bg": "flat (245, 245, 244)",
+   "dominant_top3": [
+    [
+     "blue",
+     56.2
+    ],
+    [
+     "navy",
+     18.6
+    ],
+    [
+     "indigo",
+     7.4
+    ]
+   ]
+  },
+  {
+   "n": 74,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\5e529618-83fc-4541-ade7-671fd3f50141.png",
+   "colors": [
+    {
+     "color": "green",
+     "confidence": 67.4
+    },
+    {
+     "color": "blue",
+     "confidence": 93.2
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "green",
+     67.4
+    ],
+    [
+     "blue",
+     24.2
+    ],
+    [
+     "cream",
+     1.0
+    ]
+   ]
+  },
+  {
+   "n": 75,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\5e591917-0158-4e45-84fa-1709b7755714.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 45.3
+    },
+    {
+     "color": "cream",
+     "confidence": 88.4
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "beige",
+     45.3
+    ],
+    [
+     "cream",
+     41.0
+    ],
+    [
+     "coral",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": 76,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\61340866-0eb7-4d56-960a-3f5b7a98478b.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 74.6
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     74.6
+    ],
+    [
+     "indigo",
+     11.2
+    ],
+    [
+     "coral",
+     1.6
+    ]
+   ]
+  },
+  {
+   "n": 77,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\635b1cc0-92ed-4864-ac62-3a853e8c0443.png",
+   "colors": [
+    {
+     "color": "navy",
+     "confidence": 65.9
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "navy",
+     65.9
+    ],
+    [
+     "blue",
+     17.1
+    ],
+    [
+     "indigo",
+     8.0
+    ]
+   ]
+  },
+  {
+   "n": 78,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\63e87120-5e52-4e10-9c1e-2f6b74320752.png",
+   "colors": [
+    {
+     "color": "green",
+     "confidence": 59.3
+    },
+    {
+     "color": "khaki",
+     "confidence": 85.6
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "green",
+     59.3
+    ],
+    [
+     "khaki",
+     33.5
+    ],
+    [
+     "brown",
+     1.5
+    ]
+   ]
+  },
+  {
+   "n": 79,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\67e012fd-a60f-4162-bd29-a524b9585cbf.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 90.7
+    }
+   ],
+   "bg": "flat (243, 243, 242)",
+   "dominant_top3": [
+    [
+     "beige",
+     90.7
+    ],
+    [
+     "cream",
+     3.2
+    ],
+    [
+     "tan",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 80,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\6991defc-938d-40c7-85eb-0564424e3f92.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 79.6
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "white",
+     79.6
+    ],
+    [
+     "navy",
+     2.2
+    ],
+    [
+     "coral",
+     1.9
+    ]
+   ]
+  },
+  {
+   "n": 81,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\6bd421ad-142c-4732-8b7d-ac3bdca79752.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 80.9
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     80.9
+    ],
+    [
+     "green",
+     7.8
+    ],
+    [
+     "teal",
+     1.6
+    ]
+   ]
+  },
+  {
+   "n": 82,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\6fd8df51-de41-49f8-8a62-4abbce018f44.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 79.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     79.7
+    ],
+    [
+     "coral",
+     1.9
+    ],
+    [
+     "teal",
+     1.8
+    ]
+   ]
+  },
+  {
+   "n": 83,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\70cc8471-cbde-4fe7-921a-2c0afa85cde9.png",
+   "colors": [
+    {
+     "color": "grey",
+     "confidence": 83.6
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "grey",
+     83.6
+    ],
+    [
+     "coral",
+     1.8
+    ],
+    [
+     "teal",
+     1.4
+    ]
+   ]
+  },
+  {
+   "n": 84,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\71d87ac1-a40a-4f47-98a6-1169db05b37f.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 74.5
+    },
+    {
+     "color": "white",
+     "confidence": 82.6
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     74.5
+    ],
+    [
+     "white",
+     7.4
+    ],
+    [
+     "coral",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": 85,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\7425a656-8841-47f7-afa8-be5bd17e337e.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 89.4
+    }
+   ],
+   "bg": "busy → +rembg",
+   "dominant_top3": [
+    [
+     "white",
+     89.4
+    ],
+    [
+     "coral",
+     1.2
+    ],
+    [
+     "teal",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 86,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\7440854a-2dd4-4b42-addb-0b5cb8699048.png",
+   "colors": [
+    {
+     "color": "brown",
+     "confidence": 95.3
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "brown",
+     95.3
+    ],
+    [
+     "coral",
+     0.7
+    ],
+    [
+     "multicolor",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 87,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\7655fe44-24b2-4517-bcbb-4d57d9102716.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 59.7
+    },
+    {
+     "color": "tan",
+     "confidence": 76.5
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "beige",
+     59.7
+    ],
+    [
+     "tan",
+     25.4
+    ],
+    [
+     "brown",
+     3.7
+    ]
+   ]
+  },
+  {
+   "n": 88,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\77f21de2-8cd3-40f8-bc2d-bb08ebe58b96.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 76.0
+    },
+    {
+     "color": "black",
+     "confidence": 56.4
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "beige",
+     76.0
+    ],
+    [
+     "cream",
+     4.8
+    ],
+    [
+     "tan",
+     3.5
+    ]
+   ]
+  },
+  {
+   "n": 89,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\795def26-a69b-49ac-863d-8e4278742129.png",
+   "colors": [
+    {
+     "color": "red",
+     "confidence": 91.0
+    }
+   ],
+   "bg": "flat (253, 255, 254)",
+   "dominant_top3": [
+    [
+     "red",
+     91.0
+    ],
+    [
+     "coral",
+     1.0
+    ],
+    [
+     "teal",
+     0.9
+    ]
+   ]
+  },
+  {
+   "n": 90,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\79fde141-7821-4e35-9b67-d25c83fe1521.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 80.3
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "beige",
+     80.3
+    ],
+    [
+     "gold",
+     12.6
+    ],
+    [
+     "khaki",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": 91,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\7a361e81-7916-40d5-9d7f-adf524d634f0.png",
+   "colors": [
+    {
+     "color": "red",
+     "confidence": 80.8
+    },
+    {
+     "color": "black",
+     "confidence": 92.3
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "red",
+     80.8
+    ],
+    [
+     "black",
+     9.1
+    ],
+    [
+     "teal",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 92,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\7d555445-716d-4c2b-a79d-7b9d48c9d014.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 93.2
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     93.2
+    ],
+    [
+     "teal",
+     0.9
+    ],
+    [
+     "coral",
+     0.9
+    ]
+   ]
+  },
+  {
+   "n": 93,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\7e077945-1b03-450b-9a9f-1241d062f9f3.png",
+   "colors": [
+    {
+     "color": "pink",
+     "confidence": 90.8
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "pink",
+     90.8
+    ],
+    [
+     "coral",
+     1.7
+    ],
+    [
+     "teal",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 94,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\7e93a22b-19ae-4f94-b558-da799c91f385.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 80.6
+    }
+   ],
+   "bg": "flat (247, 247, 246)",
+   "dominant_top3": [
+    [
+     "black",
+     80.6
+    ],
+    [
+     "coral",
+     2.1
+    ],
+    [
+     "teal",
+     2.0
+    ]
+   ]
+  },
+  {
+   "n": 95,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\7f4263b7-d41e-4c92-a6b7-bbed5e7f4ce1.png",
+   "colors": [
+    {
+     "color": "indigo",
+     "confidence": 39.7
+    },
+    {
+     "color": "blue",
+     "confidence": 79.1
+    },
+    {
+     "color": "navy",
+     "confidence": 54.4
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "indigo",
+     39.7
+    ],
+    [
+     "blue",
+     34.7
+    ],
+    [
+     "navy",
+     18.2
+    ]
+   ]
+  },
+  {
+   "n": 96,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\7f5057fa-4a2d-4c9f-aaa0-c5a499aef4ae.png",
+   "colors": [
+    {
+     "color": "yellow",
+     "confidence": 96.5
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "yellow",
+     96.5
+    ],
+    [
+     "teal",
+     0.4
+    ],
+    [
+     "coral",
+     0.3
+    ]
+   ]
+  },
+  {
+   "n": 97,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\81b1e98c-5596-422a-b90a-035e3f336405.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 84.0
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     84.0
+    ],
+    [
+     "indigo",
+     3.9
+    ],
+    [
+     "coral",
+     1.3
+    ]
+   ]
+  },
+  {
+   "n": 98,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\83957185-d3b0-4ab9-9503-57f44a9a8eb1.png",
+   "colors": [
+    {
+     "color": "brown",
+     "confidence": 64.7
+    },
+    {
+     "color": "tan",
+     "confidence": 88.4
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "brown",
+     64.7
+    ],
+    [
+     "tan",
+     29.3
+    ],
+    [
+     "coral",
+     1.0
+    ]
+   ]
+  },
+  {
+   "n": 99,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\85327b84-0f37-44c4-8750-8bc36c33c224.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 69.4
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     69.4
+    ],
+    [
+     "brown",
+     6.1
+    ],
+    [
+     "teal",
+     2.6
+    ]
+   ]
+  },
+  {
+   "n": 100,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\85f9aee8-a379-404d-bac5-96e1f3b31eec.png",
+   "colors": [
+    {
+     "color": "coral",
+     "confidence": 61.7
+    },
+    {
+     "color": "red",
+     "confidence": 87.8
+    },
+    {
+     "color": "pink",
+     "confidence": 86.8
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "coral",
+     61.7
+    ],
+    [
+     "red",
+     12.0
+    ],
+    [
+     "pink",
+     10.4
+    ]
+   ]
+  },
+  {
+   "n": 101,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\885ecba4-03c8-4353-8bf2-e3c50e72cd4f.png",
+   "colors": [
+    {
+     "color": "tan",
+     "confidence": 92.0
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "tan",
+     92.0
+    ],
+    [
+     "brown",
+     5.4
+    ],
+    [
+     "teal",
+     0.3
+    ]
+   ]
+  },
+  {
+   "n": 102,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\896365e1-98e4-486d-8821-06af722c67f9.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 95.7
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     95.7
+    ],
+    [
+     "pink",
+     0.5
+    ],
+    [
+     "teal",
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 103,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\8d667ea7-7736-4015-8b08-4f4ed18944c8.png",
+   "colors": [
+    {
+     "color": "silver",
+     "confidence": 76.9
+    }
+   ],
+   "bg": "flat (248, 247, 247)",
+   "dominant_top3": [
+    [
+     "silver",
+     76.9
+    ],
+    [
+     "white",
+     6.1
+    ],
+    [
+     "grey",
+     4.4
+    ]
+   ]
+  },
+  {
+   "n": 104,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\8dfbad9e-abf4-4103-b730-ceb6f5cf2b02.png",
+   "colors": [
+    {
+     "color": "teal",
+     "confidence": 44.8
+    },
+    {
+     "color": "blue",
+     "confidence": 97.1
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "teal",
+     44.8
+    ],
+    [
+     "blue",
+     35.8
+    ],
+    [
+     "green",
+     6.0
+    ]
+   ]
+  },
+  {
+   "n": 105,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\8ff6ea92-3247-426f-bade-cf6fe43f770c.png",
+   "colors": [
+    {
+     "color": "yellow",
+     "confidence": 95.0
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "yellow",
+     95.0
+    ],
+    [
+     "teal",
+     0.5
+    ],
+    [
+     "coral",
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 106,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\8ffcd147-8fb7-4b93-95c7-e2138190ecf5.png",
+   "colors": [
+    {
+     "color": "khaki",
+     "confidence": 41.3
+    },
+    {
+     "color": "beige",
+     "confidence": 94.7
+    },
+    {
+     "color": "tan",
+     "confidence": 75.9
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "khaki",
+     41.3
+    ],
+    [
+     "beige",
+     32.0
+    ],
+    [
+     "tan",
+     21.7
+    ]
+   ]
+  },
+  {
+   "n": 107,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\9021ccd8-25c9-4fb1-8d58-49f9d07d984c.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 87.9
+    }
+   ],
+   "bg": "flat (217, 219, 221)",
+   "dominant_top3": [
+    [
+     "white",
+     87.9
+    ],
+    [
+     "coral",
+     1.5
+    ],
+    [
+     "teal",
+     1.2
+    ]
+   ]
+  },
+  {
+   "n": 108,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\90ea4479-a315-4769-9496-d708d454d123.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 94.5
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     94.5
+    ],
+    [
+     "coral",
+     0.7
+    ],
+    [
+     "teal",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 109,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\9516a2d3-b1f1-4a40-8f5a-2508deca2f33.png",
+   "colors": [
+    {
+     "color": "burgundy",
+     "confidence": 89.5
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "burgundy",
+     89.5
+    ],
+    [
+     "red",
+     6.5
+    ],
+    [
+     "teal",
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 110,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\954b24cd-4373-417d-a102-64ebe7478307.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 94.2
+    }
+   ],
+   "bg": "flat (245, 244, 244)",
+   "dominant_top3": [
+    [
+     "beige",
+     94.2
+    ],
+    [
+     "grey",
+     1.9
+    ],
+    [
+     "brown",
+     1.3
+    ]
+   ]
+  },
+  {
+   "n": 111,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\97c934a5-87a1-43f9-a0b6-799ca0691c4d.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 74.4
+    }
+   ],
+   "bg": "flat (244, 243, 243)",
+   "dominant_top3": [
+    [
+     "black",
+     74.4
+    ],
+    [
+     "grey",
+     2.6
+    ],
+    [
+     "teal",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": 112,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\984330f8-5df9-4a80-a0bc-4ebd43f93add.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 65.0
+    },
+    {
+     "color": "pink",
+     "confidence": 87.0
+    }
+   ],
+   "bg": "flat (219, 221, 225)",
+   "dominant_top3": [
+    [
+     "beige",
+     65.0
+    ],
+    [
+     "pink",
+     25.7
+    ],
+    [
+     "cream",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 113,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\991e5949-96cc-46ec-ac0d-3a7bbd24d00b.png",
+   "colors": [
+    {
+     "color": "grey",
+     "confidence": 89.3
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "grey",
+     89.3
+    ],
+    [
+     "coral",
+     1.3
+    ],
+    [
+     "teal",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 114,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\9aaf36fa-de54-466d-b39a-237633816073.png",
+   "colors": [
+    {
+     "color": "pink",
+     "confidence": 86.4
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "pink",
+     86.4
+    ],
+    [
+     "teal",
+     1.6
+    ],
+    [
+     "coral",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 115,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\9b62281c-2d42-41f2-a008-3bff57a7cb42.png",
+   "colors": [
+    {
+     "color": "brown",
+     "confidence": 34.1
+    },
+    {
+     "color": "tan",
+     "confidence": 88.4
+    },
+    {
+     "color": "beige",
+     "confidence": 74.7
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "brown",
+     34.1
+    ],
+    [
+     "beige",
+     26.7
+    ],
+    [
+     "tan",
+     22.8
+    ]
+   ]
+  },
+  {
+   "n": 116,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\9bfcc740-3187-4f9a-a83b-a33520e49b67.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 81.3
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     81.3
+    ],
+    [
+     "coral",
+     2.0
+    ],
+    [
+     "teal",
+     1.9
+    ]
+   ]
+  },
+  {
+   "n": 117,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\9cc0e100-a6e9-4032-94b3-72d0ecb7a420.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 74.5
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "black",
+     74.5
+    ],
+    [
+     "coral",
+     2.6
+    ],
+    [
+     "teal",
+     2.5
+    ]
+   ]
+  },
+  {
+   "n": 118,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\9d758740-1e91-42a3-b07c-1645c7224b84.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 84.1
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "white",
+     84.1
+    ],
+    [
+     "coral",
+     1.7
+    ],
+    [
+     "teal",
+     1.6
+    ]
+   ]
+  },
+  {
+   "n": 119,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\9f5a272d-6a53-4cbc-ab2b-910e80cfa50d.png",
+   "colors": [
+    {
+     "color": "silver",
+     "confidence": 93.7
+    }
+   ],
+   "bg": "flat (215, 217, 219)",
+   "dominant_top3": [
+    [
+     "silver",
+     93.7
+    ],
+    [
+     "coral",
+     0.7
+    ],
+    [
+     "teal",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 120,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a04bc941-21b7-43b4-a7f9-49aee12b56cc.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 89.4
+    }
+   ],
+   "bg": "flat (244, 243, 243)",
+   "dominant_top3": [
+    [
+     "blue",
+     89.4
+    ],
+    [
+     "indigo",
+     2.2
+    ],
+    [
+     "coral",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 121,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a0a9b8bb-c69d-4215-97ce-feb1a2af17dc.png",
+   "colors": [
+    {
+     "color": "purple",
+     "confidence": 92.5
+    }
+   ],
+   "bg": "flat (253, 255, 254)",
+   "dominant_top3": [
+    [
+     "purple",
+     92.5
+    ],
+    [
+     "blue",
+     0.9
+    ],
+    [
+     "teal",
+     0.7
+    ]
+   ]
+  },
+  {
+   "n": 122,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a1392091-5d6d-464e-8849-bc7cb17aa68e.png",
+   "colors": [
+    {
+     "color": "purple",
+     "confidence": 93.8
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "purple",
+     93.8
+    ],
+    [
+     "blue",
+     0.8
+    ],
+    [
+     "teal",
+     0.7
+    ]
+   ]
+  },
+  {
+   "n": 123,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a1c0b94c-9433-4afd-9b28-9e8ebb22a3d5.png",
+   "colors": [
+    {
+     "color": "red",
+     "confidence": 94.0
+    },
+    {
+     "color": "navy",
+     "confidence": 84.7
+    },
+    {
+     "color": "white",
+     "confidence": 77.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "red",
+     94.0
+    ],
+    [
+     "navy",
+     0.9
+    ],
+    [
+     "blue",
+     0.8
+    ]
+   ]
+  },
+  {
+   "n": 124,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a2061385-2dc5-4154-a0a9-379642822910.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 86.0
+    }
+   ],
+   "bg": "flat (244, 243, 243)",
+   "dominant_top3": [
+    [
+     "beige",
+     86.0
+    ],
+    [
+     "cream",
+     2.2
+    ],
+    [
+     "white",
+     2.0
+    ]
+   ]
+  },
+  {
+   "n": 125,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a2beb00f-aa30-4948-adb1-041375039925.png",
+   "colors": [
+    {
+     "color": "brown",
+     "confidence": 93.0
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "brown",
+     93.0
+    ],
+    [
+     "tan",
+     1.2
+    ],
+    [
+     "pink",
+     1.0
+    ]
+   ]
+  },
+  {
+   "n": 126,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a3b03aa3-cac8-4be0-acca-35053d46f9df.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 85.7
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     85.7
+    ],
+    [
+     "white",
+     3.7
+    ],
+    [
+     "silver",
+     1.7
+    ]
+   ]
+  },
+  {
+   "n": 127,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a3e16d0b-3a48-4b2c-8e90-67261653a183.png",
+   "colors": [
+    {
+     "color": "yellow",
+     "confidence": 98.7
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "yellow",
+     98.7
+    ],
+    [
+     "coral",
+     0.2
+    ],
+    [
+     "teal",
+     0.2
+    ]
+   ]
+  },
+  {
+   "n": 128,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a5b0bb35-8e97-4956-b233-ba35fe2d18be.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 96.7
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "beige",
+     96.7
+    ],
+    [
+     "cream",
+     0.6
+    ],
+    [
+     "pink",
+     0.4
+    ]
+   ]
+  },
+  {
+   "n": 129,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a5b60345-6286-4d84-a237-584133d0573a.png",
+   "colors": [
+    {
+     "color": "tan",
+     "confidence": 72.9
+    },
+    {
+     "color": "brown",
+     "confidence": 76.5
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "tan",
+     72.9
+    ],
+    [
+     "brown",
+     21.8
+    ],
+    [
+     "teal",
+     0.8
+    ]
+   ]
+  },
+  {
+   "n": 130,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a5ce4dcd-7d28-472d-b627-3de02f47c241.png",
+   "colors": [
+    {
+     "color": "silver",
+     "confidence": 83.2
+    }
+   ],
+   "bg": "flat (216, 218, 220)",
+   "dominant_top3": [
+    [
+     "silver",
+     83.2
+    ],
+    [
+     "gold",
+     6.1
+    ],
+    [
+     "white",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": 131,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a7202483-947c-49f5-a375-bce8c910e13c.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 82.6
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "white",
+     82.6
+    ],
+    [
+     "cream",
+     2.3
+    ],
+    [
+     "coral",
+     1.6
+    ]
+   ]
+  },
+  {
+   "n": 132,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a789f4c2-187b-4871-b8e6-0cabbdf4bc2b.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 79.8
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     79.8
+    ],
+    [
+     "coral",
+     2.1
+    ],
+    [
+     "teal",
+     1.9
+    ]
+   ]
+  },
+  {
+   "n": 133,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\a8846fd6-d917-496b-ad41-63ac8ac2a8e0.png",
+   "colors": [
+    {
+     "color": "silver",
+     "confidence": 68.5
+    },
+    {
+     "color": "gold",
+     "confidence": 73.8
+    }
+   ],
+   "bg": "flat (215, 217, 219)",
+   "dominant_top3": [
+    [
+     "silver",
+     68.5
+    ],
+    [
+     "gold",
+     14.0
+    ],
+    [
+     "coral",
+     1.6
+    ]
+   ]
+  },
+  {
+   "n": 134,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\ac6aa910-0cad-4470-889c-2f439a625a7f.png",
+   "colors": [
+    {
+     "color": "multicolor",
+     "confidence": 98.9
+    }
+   ],
+   "bg": "flat (245, 245, 244)",
+   "dominant_top3": [
+    [
+     "multicolor",
+     98.9
+    ],
+    [
+     "coral",
+     0.2
+    ],
+    [
+     "red",
+     0.1
+    ]
+   ]
+  },
+  {
+   "n": 135,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\ad27ed14-f107-4e37-be6c-daaf9109090c.png",
+   "colors": [
+    {
+     "color": "brown",
+     "confidence": 91.1
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "brown",
+     91.1
+    ],
+    [
+     "tan",
+     1.3
+    ],
+    [
+     "silver",
+     0.9
+    ]
+   ]
+  },
+  {
+   "n": 136,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\adbd8f2b-aa5c-4531-9ff4-b79a6713affd.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 79.1
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     79.1
+    ],
+    [
+     "coral",
+     2.2
+    ],
+    [
+     "teal",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": 137,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\aec225da-bf97-415d-86a6-c7612670519c.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 80.7
+    }
+   ],
+   "bg": "flat (244, 244, 243)",
+   "dominant_top3": [
+    [
+     "black",
+     80.7
+    ],
+    [
+     "coral",
+     2.1
+    ],
+    [
+     "teal",
+     2.0
+    ]
+   ]
+  },
+  {
+   "n": 138,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\af199787-5703-4787-a742-32df4d77125b.png",
+   "colors": [
+    {
+     "color": "cream",
+     "confidence": 45.6
+    }
+   ],
+   "bg": "busy → +rembg",
+   "dominant_top3": [
+    [
+     "cream",
+     45.6
+    ],
+    [
+     "beige",
+     15.9
+    ],
+    [
+     "white",
+     15.6
+    ]
+   ]
+  },
+  {
+   "n": 139,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\af597438-7a03-4acc-96f4-e92b55ed8d10.png",
+   "colors": [
+    {
+     "color": "red",
+     "confidence": 72.4
+    },
+    {
+     "color": "pink",
+     "confidence": 76.1
+    },
+    {
+     "color": "green",
+     "confidence": 75.5
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "red",
+     72.4
+    ],
+    [
+     "pink",
+     6.1
+    ],
+    [
+     "multicolor",
+     2.9
+    ]
+   ]
+  },
+  {
+   "n": 140,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\af97eebf-e5de-41b2-bcab-6e786a0ffc29.png",
+   "colors": [
+    {
+     "color": "silver",
+     "confidence": 62.8
+    },
+    {
+     "color": "blue",
+     "confidence": 80.2
+    }
+   ],
+   "bg": "flat (213, 215, 216)",
+   "dominant_top3": [
+    [
+     "silver",
+     62.8
+    ],
+    [
+     "blue",
+     20.8
+    ],
+    [
+     "gold",
+     1.8
+    ]
+   ]
+  },
+  {
+   "n": 141,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\aff5d89a-a2ef-4bc2-a02f-5a51b85222ca.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 94.8
+    }
+   ],
+   "bg": "flat (241, 241, 240)",
+   "dominant_top3": [
+    [
+     "beige",
+     94.8
+    ],
+    [
+     "cream",
+     2.2
+    ],
+    [
+     "teal",
+     0.4
+    ]
+   ]
+  },
+  {
+   "n": 142,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\b27095c9-05ea-43a4-a257-2b73b53c0d92.png",
+   "colors": [
+    {
+     "color": "pink",
+     "confidence": 90.4
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "pink",
+     90.4
+    ],
+    [
+     "teal",
+     1.1
+    ],
+    [
+     "white",
+     0.8
+    ]
+   ]
+  },
+  {
+   "n": 143,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\b2cfa126-ca0d-4d82-a3b5-cbebbc6a8543.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 78.2
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     78.2
+    ],
+    [
+     "coral",
+     2.1
+    ],
+    [
+     "teal",
+     2.0
+    ]
+   ]
+  },
+  {
+   "n": 144,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\b4e95be2-1664-4652-a154-53261bd0d2f8.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 89.0
+    }
+   ],
+   "bg": "flat (244, 244, 243)",
+   "dominant_top3": [
+    [
+     "beige",
+     89.0
+    ],
+    [
+     "tan",
+     3.0
+    ],
+    [
+     "pink",
+     1.9
+    ]
+   ]
+  },
+  {
+   "n": 145,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\b505a3a6-dd49-49b4-b876-c71ad3cbccf8.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 60.5
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "beige",
+     60.5
+    ],
+    [
+     "tan",
+     23.8
+    ],
+    [
+     "khaki",
+     4.1
+    ]
+   ]
+  },
+  {
+   "n": 146,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\b6722c79-d1e2-4e1b-89b4-64d7a317b88c.png",
+   "colors": [
+    {
+     "color": "green",
+     "confidence": 86.5
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "green",
+     86.5
+    ],
+    [
+     "gold",
+     1.8
+    ],
+    [
+     "coral",
+     1.7
+    ]
+   ]
+  },
+  {
+   "n": 147,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\b7d5dd39-3e63-459c-a256-ee5d4a33e8ea.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 85.4
+    }
+   ],
+   "bg": "flat (208, 209, 211)",
+   "dominant_top3": [
+    [
+     "white",
+     85.4
+    ],
+    [
+     "coral",
+     1.7
+    ],
+    [
+     "teal",
+     1.2
+    ]
+   ]
+  },
+  {
+   "n": 148,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\b7ee61b0-affe-4f06-bc8b-916499529d4c.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 77.6
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     77.6
+    ],
+    [
+     "coral",
+     1.9
+    ],
+    [
+     "teal",
+     1.8
+    ]
+   ]
+  },
+  {
+   "n": 149,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\b800c622-182a-401b-94e8-3f7e3e462a46.png",
+   "colors": [
+    {
+     "color": "cream",
+     "confidence": 49.9
+    }
+   ],
+   "bg": "flat (215, 215, 215)",
+   "dominant_top3": [
+    [
+     "cream",
+     49.9
+    ],
+    [
+     "beige",
+     28.1
+    ],
+    [
+     "white",
+     5.8
+    ]
+   ]
+  },
+  {
+   "n": 150,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\b82d3d2f-fb55-418e-b026-ec887e13212b.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 86.0
+    }
+   ],
+   "bg": "flat (246, 245, 245)",
+   "dominant_top3": [
+    [
+     "beige",
+     86.0
+    ],
+    [
+     "cream",
+     2.5
+    ],
+    [
+     "white",
+     2.4
+    ]
+   ]
+  },
+  {
+   "n": 151,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\b983429b-3e79-4d09-9ec3-218d9f469ff8.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 78.3
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     78.3
+    ],
+    [
+     "coral",
+     2.2
+    ],
+    [
+     "teal",
+     2.0
+    ]
+   ]
+  },
+  {
+   "n": 152,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\ba7a6c78-6bca-4889-8bee-8629fca3c639.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 81.4
+    },
+    {
+     "color": "white",
+     "confidence": 84.8
+    },
+    {
+     "color": "navy",
+     "confidence": 40.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     81.4
+    ],
+    [
+     "navy",
+     5.4
+    ],
+    [
+     "white",
+     2.2
+    ]
+   ]
+  },
+  {
+   "n": 153,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\bcbaf52c-d689-4802-b443-3d1ba9e4d999.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 77.2
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     77.2
+    ],
+    [
+     "coral",
+     2.5
+    ],
+    [
+     "teal",
+     2.2
+    ]
+   ]
+  },
+  {
+   "n": 154,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\bd157177-2abd-4896-a50b-bba385afc0fb.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 69.6
+    },
+    {
+     "color": "tan",
+     "confidence": 74.8
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "beige",
+     69.6
+    ],
+    [
+     "tan",
+     21.5
+    ],
+    [
+     "khaki",
+     3.0
+    ]
+   ]
+  },
+  {
+   "n": 155,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\be6ae092-88b9-424e-b4e0-f90f9d330f7c.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 77.2
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     77.2
+    ],
+    [
+     "tan",
+     2.3
+    ],
+    [
+     "coral",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": 156,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\bf14e8fd-48af-4dac-8c60-2b54ed29ccb9.png",
+   "colors": [
+    {
+     "color": "khaki",
+     "confidence": 37.8
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "khaki",
+     37.8
+    ],
+    [
+     "beige",
+     26.0
+    ],
+    [
+     "green",
+     13.5
+    ]
+   ]
+  },
+  {
+   "n": 157,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\c1f6bc4c-59d7-4b55-98b9-8a1a33e3d9ea.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 51.4
+    }
+   ],
+   "bg": "flat (247, 247, 246)",
+   "dominant_top3": [
+    [
+     "white",
+     51.4
+    ],
+    [
+     "cream",
+     30.7
+    ],
+    [
+     "khaki",
+     2.0
+    ]
+   ]
+  },
+  {
+   "n": 158,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\c3392707-395b-4db5-9bc0-9b853587e1b1.png",
+   "colors": [
+    {
+     "color": "pink",
+     "confidence": 88.8
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "pink",
+     88.8
+    ],
+    [
+     "teal",
+     1.1
+    ],
+    [
+     "khaki",
+     0.9
+    ]
+   ]
+  },
+  {
+   "n": 159,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\c3845b04-3312-466c-9d07-9ca4294e7e2a.png",
+   "colors": [
+    {
+     "color": "grey",
+     "confidence": 42.6
+    },
+    {
+     "color": "silver",
+     "confidence": 63.0
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "grey",
+     42.6
+    ],
+    [
+     "silver",
+     38.8
+    ],
+    [
+     "black",
+     4.1
+    ]
+   ]
+  },
+  {
+   "n": 160,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\c3b3831a-523f-43bb-a34a-e4188176b85f.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 83.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "white",
+     83.7
+    ],
+    [
+     "cream",
+     4.3
+    ],
+    [
+     "coral",
+     1.4
+    ]
+   ]
+  },
+  {
+   "n": 161,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\c5272129-c413-4b1b-a19e-73a7a6316099.png",
+   "colors": [
+    {
+     "color": "grey",
+     "confidence": 85.2
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "grey",
+     85.2
+    ],
+    [
+     "silver",
+     3.5
+    ],
+    [
+     "coral",
+     1.6
+    ]
+   ]
+  },
+  {
+   "n": 162,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\c5a1efe8-1be2-40f5-a99d-7228c6bcf020.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 79.8
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     79.8
+    ],
+    [
+     "teal",
+     2.1
+    ],
+    [
+     "coral",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": 163,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\c695b95c-aa75-4525-a852-aac8f9d16aa9.png",
+   "colors": [
+    {
+     "color": "navy",
+     "confidence": 84.4
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "navy",
+     84.4
+    ],
+    [
+     "blue",
+     3.2
+    ],
+    [
+     "indigo",
+     2.3
+    ]
+   ]
+  },
+  {
+   "n": 164,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\c78b7f40-4a76-4d43-9eec-7c9844d1afab.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 95.0
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "beige",
+     95.0
+    ],
+    [
+     "gold",
+     1.2
+    ],
+    [
+     "tan",
+     0.7
+    ]
+   ]
+  },
+  {
+   "n": 165,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\c8c10a62-4b17-4dba-8e58-f9b88aa8b4fd.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 79.3
+    }
+   ],
+   "bg": "flat (248, 247, 247)",
+   "dominant_top3": [
+    [
+     "black",
+     79.3
+    ],
+    [
+     "coral",
+     1.9
+    ],
+    [
+     "teal",
+     1.9
+    ]
+   ]
+  },
+  {
+   "n": 166,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\ca9c6b29-65ae-4010-9855-c67a3f191583.png",
+   "colors": [
+    {
+     "color": "green",
+     "confidence": 90.5
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "green",
+     90.5
+    ],
+    [
+     "khaki",
+     2.1
+    ],
+    [
+     "coral",
+     0.9
+    ]
+   ]
+  },
+  {
+   "n": 167,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\caba9f9a-e854-40eb-bcd7-b7abd2147afe.png",
+   "colors": [
+    {
+     "color": "cream",
+     "confidence": 57.2
+    }
+   ],
+   "bg": "flat (244, 243, 243)",
+   "dominant_top3": [
+    [
+     "cream",
+     57.2
+    ],
+    [
+     "white",
+     16.0
+    ],
+    [
+     "beige",
+     7.7
+    ]
+   ]
+  },
+  {
+   "n": 168,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\cb451428-6e26-4383-83d7-1a2ecfaaa6b3.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 82.4
+    }
+   ],
+   "bg": "flat (219, 220, 223)",
+   "dominant_top3": [
+    [
+     "white",
+     82.4
+    ],
+    [
+     "grey",
+     2.3
+    ],
+    [
+     "silver",
+     1.6
+    ]
+   ]
+  },
+  {
+   "n": 169,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\cbb75b10-2c3e-4056-b269-669c109a0cca.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 35.1
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     35.1
+    ],
+    [
+     "teal",
+     16.0
+    ],
+    [
+     "white",
+     8.9
+    ]
+   ]
+  },
+  {
+   "n": 170,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\cccd553c-5ff6-4831-86d3-412cc3f8c743.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 91.4
+    },
+    {
+     "color": "red",
+     "confidence": 81.1
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "beige",
+     91.4
+    ],
+    [
+     "tan",
+     3.8
+    ],
+    [
+     "red",
+     0.8
+    ]
+   ]
+  },
+  {
+   "n": 171,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\cd9756f5-ff36-4aba-ab0c-ae30bd0f8472.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 77.1
+    },
+    {
+     "color": "silver",
+     "confidence": 61.8
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     77.1
+    ],
+    [
+     "silver",
+     14.8
+    ],
+    [
+     "coral",
+     0.9
+    ]
+   ]
+  },
+  {
+   "n": 172,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\ce994765-c67f-46a1-958d-961153dab10c.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 65.9
+    },
+    {
+     "color": "navy",
+     "confidence": 60.1
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     65.9
+    ],
+    [
+     "navy",
+     21.3
+    ],
+    [
+     "indigo",
+     2.5
+    ]
+   ]
+  },
+  {
+   "n": 173,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\cf8ce7c2-8d49-4688-a4c7-47501241ea1c.png",
+   "colors": [
+    {
+     "color": "burgundy",
+     "confidence": 95.6
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "burgundy",
+     95.6
+    ],
+    [
+     "red",
+     1.2
+    ],
+    [
+     "teal",
+     0.3
+    ]
+   ]
+  },
+  {
+   "n": 174,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\d0c46f75-015b-4a33-b8dc-30f9c9df86d9.png",
+   "colors": [
+    {
+     "color": "green",
+     "confidence": 95.9
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "green",
+     95.9
+    ],
+    [
+     "coral",
+     0.6
+    ],
+    [
+     "teal",
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 175,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\d223dfe2-f230-4a08-8f6d-080c94b9cc58.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 77.7
+    },
+    {
+     "color": "white",
+     "confidence": 90.3
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     77.7
+    ],
+    [
+     "white",
+     3.2
+    ],
+    [
+     "coral",
+     1.9
+    ]
+   ]
+  },
+  {
+   "n": 176,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\d536953c-a22f-480f-a670-93640150c0a6.png",
+   "colors": [
+    {
+     "color": "silver",
+     "confidence": 93.8
+    }
+   ],
+   "bg": "busy → +rembg",
+   "dominant_top3": [
+    [
+     "silver",
+     93.8
+    ],
+    [
+     "white",
+     0.7
+    ],
+    [
+     "coral",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 177,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\d68e1810-9b67-4a18-9be7-a620cee55423.png",
+   "colors": [
+    {
+     "color": "purple",
+     "confidence": 94.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "purple",
+     94.7
+    ],
+    [
+     "teal",
+     0.8
+    ],
+    [
+     "coral",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 178,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\d77999bf-5bca-4076-8208-ccb7b4bfecd1.png",
+   "colors": [
+    {
+     "color": "grey",
+     "confidence": 88.4
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "grey",
+     88.4
+    ],
+    [
+     "coral",
+     1.5
+    ],
+    [
+     "teal",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 179,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\d77c15ea-e4ff-4f15-8d76-7b254ce52ae2.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 85.0
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     85.0
+    ],
+    [
+     "pink",
+     5.4
+    ],
+    [
+     "teal",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 180,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\dbbeb2bc-d670-4b9b-975b-7c081cf08a51.png",
+   "colors": [
+    {
+     "color": "pink",
+     "confidence": 89.5
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "pink",
+     89.5
+    ],
+    [
+     "khaki",
+     2.0
+    ],
+    [
+     "teal",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 181,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\dc04fc52-b12b-4275-aa84-99fb1208bd51.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 72.9
+    }
+   ],
+   "bg": "flat (244, 244, 243)",
+   "dominant_top3": [
+    [
+     "black",
+     72.9
+    ],
+    [
+     "grey",
+     2.6
+    ],
+    [
+     "coral",
+     2.3
+    ]
+   ]
+  },
+  {
+   "n": 182,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\e05a4a63-0838-4a57-a4b9-486cbbd70865.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 80.6
+    }
+   ],
+   "bg": "flat (244, 244, 243)",
+   "dominant_top3": [
+    [
+     "black",
+     80.6
+    ],
+    [
+     "coral",
+     2.0
+    ],
+    [
+     "teal",
+     2.0
+    ]
+   ]
+  },
+  {
+   "n": 183,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\e25a1810-cee3-49a0-8ea1-98a5e4ba0aa2.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 83.2
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "blue",
+     83.2
+    ],
+    [
+     "indigo",
+     4.5
+    ],
+    [
+     "coral",
+     1.4
+    ]
+   ]
+  },
+  {
+   "n": 184,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\e321ed05-504c-4a74-bf4d-e3a8e0123cbe.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 80.9
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     80.9
+    ],
+    [
+     "coral",
+     1.9
+    ],
+    [
+     "teal",
+     1.8
+    ]
+   ]
+  },
+  {
+   "n": 185,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\e4a054f1-6f21-4c71-9e83-42fdd291b123.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 75.8
+    },
+    {
+     "color": "beige",
+     "confidence": 72.2
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     75.8
+    ],
+    [
+     "beige",
+     2.7
+    ],
+    [
+     "coral",
+     2.4
+    ]
+   ]
+  },
+  {
+   "n": 186,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\e508ee44-a191-4c7b-bc51-64357971c526.png",
+   "colors": [
+    {
+     "color": "blue",
+     "confidence": 74.0
+    }
+   ],
+   "bg": "flat (245, 244, 244)",
+   "dominant_top3": [
+    [
+     "blue",
+     74.0
+    ],
+    [
+     "indigo",
+     13.6
+    ],
+    [
+     "navy",
+     1.7
+    ]
+   ]
+  },
+  {
+   "n": 187,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\e587e6de-df67-40a7-a71d-4c3bd03c3e69.png",
+   "colors": [
+    {
+     "color": "white",
+     "confidence": 85.9
+    }
+   ],
+   "bg": "plain",
+   "dominant_top3": [
+    [
+     "white",
+     85.9
+    ],
+    [
+     "coral",
+     1.4
+    ],
+    [
+     "cream",
+     1.4
+    ]
+   ]
+  },
+  {
+   "n": 188,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\e5e914b4-86be-4baa-ae91-b70fb30ce2f1.png",
+   "colors": [
+    {
+     "color": "brown",
+     "confidence": 69.0
+    }
+   ],
+   "bg": "flat (253, 255, 254)",
+   "dominant_top3": [
+    [
+     "brown",
+     69.0
+    ],
+    [
+     "orange",
+     11.9
+    ],
+    [
+     "tan",
+     7.0
+    ]
+   ]
+  },
+  {
+   "n": 189,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\e6166f93-1391-4387-af6a-e04e42a1d287.png",
+   "colors": [
+    {
+     "color": "red",
+     "confidence": 94.0
+    }
+   ],
+   "bg": "flat (253, 255, 255)",
+   "dominant_top3": [
+    [
+     "red",
+     94.0
+    ],
+    [
+     "coral",
+     0.7
+    ],
+    [
+     "teal",
+     0.7
+    ]
+   ]
+  },
+  {
+   "n": 190,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\eb16cf19-7722-4019-92d8-79edb0a30966.png",
+   "colors": [
+    {
+     "color": "brown",
+     "confidence": 84.4
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "brown",
+     84.4
+    ],
+    [
+     "beige",
+     3.2
+    ],
+    [
+     "tan",
+     2.3
+    ]
+   ]
+  },
+  {
+   "n": 191,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\edce9de7-4d95-4569-ad4f-85eb44c05636.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 77.2
+    }
+   ],
+   "bg": "flat (254, 254, 254)",
+   "dominant_top3": [
+    [
+     "black",
+     77.2
+    ],
+    [
+     "grey",
+     2.2
+    ],
+    [
+     "coral",
+     2.2
+    ]
+   ]
+  },
+  {
+   "n": 192,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\eea7e866-98c9-475f-9b5e-a65747471ae5.png",
+   "colors": [
+    {
+     "color": "cream",
+     "confidence": 77.6
+    }
+   ],
+   "bg": "flat (217, 218, 223)",
+   "dominant_top3": [
+    [
+     "cream",
+     77.6
+    ],
+    [
+     "beige",
+     6.9
+    ],
+    [
+     "white",
+     2.9
+    ]
+   ]
+  },
+  {
+   "n": 193,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\f0a5c593-85cf-4245-8746-33476bc1f013.png",
+   "colors": [
+    {
+     "color": "navy",
+     "confidence": 60.9
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "navy",
+     60.9
+    ],
+    [
+     "blue",
+     18.2
+    ],
+    [
+     "indigo",
+     9.3
+    ]
+   ]
+  },
+  {
+   "n": 194,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\f19fbd20-58bc-4809-b3f6-1b4030aaec57.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 77.3
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     77.3
+    ],
+    [
+     "coral",
+     2.3
+    ],
+    [
+     "teal",
+     2.3
+    ]
+   ]
+  },
+  {
+   "n": 195,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\f3581fd8-1a0e-468e-b666-2d488bf9fd42.png",
+   "colors": [
+    {
+     "color": "pink",
+     "confidence": 91.7
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "pink",
+     91.7
+    ],
+    [
+     "teal",
+     0.9
+    ],
+    [
+     "multicolor",
+     0.7
+    ]
+   ]
+  },
+  {
+   "n": 196,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\f6b114c6-442d-4201-9d35-da17844ace5e.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 80.0
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     80.0
+    ],
+    [
+     "coral",
+     2.0
+    ],
+    [
+     "teal",
+     1.8
+    ]
+   ]
+  },
+  {
+   "n": 197,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\f828ee15-80bb-458e-bb2e-02008b848503.png",
+   "colors": [
+    {
+     "color": "silver",
+     "confidence": 94.9
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "silver",
+     94.9
+    ],
+    [
+     "coral",
+     0.6
+    ],
+    [
+     "teal",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 198,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\f8665a6d-779e-4ec9-b99f-f14911a74604.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 78.5
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "black",
+     78.5
+    ],
+    [
+     "teal",
+     2.2
+    ],
+    [
+     "coral",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": 199,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\f93ffb95-bf44-4e48-b656-ddf98387b71e.png",
+   "colors": [
+    {
+     "color": "silver",
+     "confidence": 94.1
+    }
+   ],
+   "bg": "flat (216, 217, 217)",
+   "dominant_top3": [
+    [
+     "silver",
+     94.1
+    ],
+    [
+     "coral",
+     0.7
+    ],
+    [
+     "teal",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 200,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\f9a69c22-ae6f-4190-8391-0ce694ace3a7.png",
+   "colors": [
+    {
+     "color": "gold",
+     "confidence": 92.2
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "gold",
+     92.2
+    ],
+    [
+     "pink",
+     1.6
+    ],
+    [
+     "silver",
+     0.9
+    ]
+   ]
+  },
+  {
+   "n": 201,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\fa068c18-4df0-4322-b242-1c70bfcd6935.png",
+   "colors": [
+    {
+     "color": "green",
+     "confidence": 76.5
+    },
+    {
+     "color": "khaki",
+     "confidence": 74.3
+    }
+   ],
+   "bg": "flat (253, 253, 254)",
+   "dominant_top3": [
+    [
+     "green",
+     76.5
+    ],
+    [
+     "khaki",
+     17.6
+    ],
+    [
+     "olive",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 202,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\fa4f39b8-cb2a-455b-8c22-ce0af9f0731f.png",
+   "colors": [
+    {
+     "color": "pink",
+     "confidence": 92.8
+    }
+   ],
+   "bg": "flat (255, 255, 255)",
+   "dominant_top3": [
+    [
+     "pink",
+     92.8
+    ],
+    [
+     "teal",
+     0.9
+    ],
+    [
+     "coral",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 203,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\fa9b2215-8f66-416d-aece-e0964a321b4a.png",
+   "colors": [
+    {
+     "color": "burgundy",
+     "confidence": 96.7
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "burgundy",
+     96.7
+    ],
+    [
+     "purple",
+     0.8
+    ],
+    [
+     "red",
+     0.6
+    ]
+   ]
+  },
+  {
+   "n": 204,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\fb6a6465-828c-4f77-a042-0afbbe426a92.png",
+   "colors": [
+    {
+     "color": "black",
+     "confidence": 70.6
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "black",
+     70.6
+    ],
+    [
+     "brown",
+     2.5
+    ],
+    [
+     "white",
+     2.5
+    ]
+   ]
+  },
+  {
+   "n": 205,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\fc93ab60-87dd-4d6b-bf25-644e8f14d533.png",
+   "colors": [
+    {
+     "color": "silver",
+     "confidence": 93.5
+    }
+   ],
+   "bg": "busy → +rembg",
+   "dominant_top3": [
+    [
+     "silver",
+     93.5
+    ],
+    [
+     "teal",
+     0.7
+    ],
+    [
+     "coral",
+     0.7
+    ]
+   ]
+  },
+  {
+   "n": 206,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\fca34ab9-b86c-42b6-88a4-79f0596211d3.png",
+   "colors": [
+    {
+     "color": "tan",
+     "confidence": 77.3
+    },
+    {
+     "color": "beige",
+     "confidence": 93.4
+    }
+   ],
+   "bg": "flat (254, 255, 254)",
+   "dominant_top3": [
+    [
+     "tan",
+     77.3
+    ],
+    [
+     "beige",
+     17.2
+    ],
+    [
+     "brown",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": 207,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\fe8116c8-df88-4de5-972b-1c96a5696844.png",
+   "colors": [
+    {
+     "color": "yellow",
+     "confidence": 93.6
+    }
+   ],
+   "bg": "flat (254, 255, 255)",
+   "dominant_top3": [
+    [
+     "yellow",
+     93.6
+    ],
+    [
+     "gold",
+     1.2
+    ],
+    [
+     "teal",
+     0.8
+    ]
+   ]
+  },
+  {
+   "n": 208,
+   "path": "D:\\Ndq809\\Projects\\StylistAI_UI_UX\\StylistAI_Backend\\uploads\\1826beac-a16a-4698-83b2-c29fa803bcb2\\wardrobe\\ffac2b73-3abb-4ff6-b556-11129661077e.png",
+   "colors": [
+    {
+     "color": "beige",
+     "confidence": 38.5
+    }
+   ],
+   "bg": "flat (247, 247, 246)",
+   "dominant_top3": [
+    [
+     "beige",
+     38.5
+    ],
+    [
+     "white",
+     26.3
+    ],
+    [
+     "cream",
+     18.2
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ssense bg=orig raw    dom_acc=0.8838 macro=0.7865 ['black->grey:34', 'white->cream:28', 'grey->black:25', 'indigo->blue:21', 'navy->black:20']
+ssense bg=241  raw    dom_acc=0.8868 macro=0.7992 ['black->grey:32', 'grey->black:27', 'white->cream:24', 'blue->navy:20', 'indigo->blue:20']
+ssense bg=232  raw    dom_acc=0.8838 macro=0.7940 ['black->grey:32', 'grey->black:27', 'black->navy:26', 'white->cream:22', 'indigo->blue:22']
+rw     bg=255  raw    acc=43/47=0.915 meanP=0.753 bear=beige 0.93 misses=[('IMG_0284', 'white', 0.429), ('IMG_0292', 'grey', 0.722), ('IMG_0294', 'indigo', 0.474), ('IMG_0304', 'green', 0.565)]
+rw     bg=241  raw    acc=42/47=0.894 meanP=0.746 bear=beige 0.93 misses=[('IMG_0284', 'white', 0.429), ('IMG_0292', 'grey', 0.688), ('IMG_0294', 'indigo', 0.462), ('IMG_0299', 'silver', 0.412), ('IMG_0304', 'green', 0.572)]
+ssense bg=orig whiten dom_acc=0.8838 macro=0.7865 ['black->grey:34', 'white->cream:28', 'grey->black:25', 'indigo->blue:21', 'navy->black:20']
+ssense bg=241  whiten dom_acc=0.8862 macro=0.7965 ['black->grey:32', 'grey->black:27', 'white->cream:23', 'blue->navy:20', 'indigo->blue:20']
+ssense bg=232  whiten dom_acc=0.8842 macro=0.7938 ['black->grey:32', 'grey->black:26', 'black->navy:24', 'indigo->blue:22', 'white->cream:21']
+rw     bg=255  whiten acc=43/47=0.915 meanP=0.753 bear=beige 0.948 misses=[('IMG_0284', 'white', 0.429), ('IMG_0292', 'grey', 0.722), ('IMG_0294', 'indigo', 0.474), ('IMG_0304', 'green', 0.565)]
+rw     bg=241  whiten acc=42/47=0.894 meanP=0.751 bear=beige 0.948 misses=[('IMG_0284', 'white', 0.409), ('IMG_0292', 'grey', 0.709), ('IMG_0294', 'indigo', 0.488), ('IMG_0299', 'silver', 0.421), ('IMG_0304', 'green', 0.581)]
+→ color_work\results\white_bg_v3.json 752s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+color_work/results/probs_v3_val.pt 311s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+color_work/results/probs_v3_test.pt 1002s

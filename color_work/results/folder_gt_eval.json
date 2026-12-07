@@ -1,0 +1,158 @@
+{
+ "v3_flip_replace": {
+  "acc": 0.9714,
+  "mean_accept_prob": 0.8322,
+  "misses": [
+   [
+    32,
+    "navy",
+    "blue",
+    62.7
+   ],
+   [
+    89,
+    "brown",
+    "burgundy",
+    48.8
+   ],
+   [
+    99,
+    "black",
+    "navy",
+    76.4
+   ],
+   [
+    116,
+    "white",
+    "silver",
+    59.3
+   ],
+   [
+    149,
+    "navy",
+    "blue",
+    50.4
+   ],
+   [
+    207,
+    "teal",
+    "blue",
+    30.4
+   ]
+  ]
+ },
+ "v3_none_replace": {
+  "acc": 0.9714,
+  "mean_accept_prob": 0.8326,
+  "misses": [
+   [
+    32,
+    "navy",
+    "blue",
+    67.0
+   ],
+   [
+    89,
+    "brown",
+    "burgundy",
+    47.0
+   ],
+   [
+    99,
+    "black",
+    "navy",
+    74.1
+   ],
+   [
+    116,
+    "white",
+    "silver",
+    80.6
+   ],
+   [
+    149,
+    "navy",
+    "blue",
+    51.2
+   ],
+   [
+    207,
+    "teal",
+    "green",
+    34.7
+   ]
+  ]
+ },
+ "v3_multi_replace": {
+  "acc": 0.981,
+  "mean_accept_prob": 0.8314,
+  "misses": [
+   [
+    32,
+    "navy",
+    "blue",
+    64.1
+   ],
+   [
+    99,
+    "black",
+    "navy",
+    78.6
+   ],
+   [
+    116,
+    "white",
+    "silver",
+    62.5
+   ],
+   [
+    149,
+    "navy",
+    "blue",
+    53.2
+   ]
+  ]
+ },
+ "v2_flip_replace": {
+  "acc": 0.9714,
+  "mean_accept_prob": 0.8305,
+  "misses": [
+   [
+    32,
+    "navy",
+    "blue",
+    50.4
+   ],
+   [
+    89,
+    "brown",
+    "burgundy",
+    51.1
+   ],
+   [
+    99,
+    "black",
+    "navy",
+    77.1
+   ],
+   [
+    116,
+    "white",
+    "silver",
+    74.3
+   ],
+   [
+    149,
+    "navy",
+    "blue",
+    45.9
+   ],
+   [
+    207,
+    "teal",
+    "blue",
+    30.6
+   ]
+  ]
+ }
+}

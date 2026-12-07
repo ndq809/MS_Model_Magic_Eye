@@ -1,0 +1,8 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+val inference 355s
+thresholds: {'beige': 0.66, 'black': 0.44, 'blue': 0.52, 'brown': 0.76, 'burgundy': 0.82, 'coral': 0.8, 'cream': 0.64, 'gold': 0.86, 'green': 0.72, 'grey': 0.48, 'indigo': 0.56, 'khaki': 0.78, 'multicolor': 0.8, 'navy': 0.54, 'olive': 0.72, 'orange': 0.66, 'pink': 0.74, 'purple': 0.76, 'red': 0.62, 'silver': 0.76, 'tan': 0.8, 'teal': 0.8, 'white': 0.6, 'yellow': 0.72}
+TEST {'n': 12808, 'dom_acc': 0.8658, 'dom_in_primary': 0.8822, 'macro_recall': 0.7737} {'set_precision': 0.8178, 'set_recall': 0.8717, 'set_f1': 0.8439, 'set_exact': 0.7534}
+REAL-WORLD bg=never: 45/47 = 0.957  mean P(correct)=0.748  misses: [('IMG_0292', 'white', 'grey'), ('IMG_0294', 'blue', 'indigo')]
+REAL-WORLD bg=always: 43/47 = 0.915  mean P(correct)=0.729  misses: [('IMG_0287', 'white', 'cream'), ('IMG_0292', 'white', 'grey'), ('IMG_0294', 'blue', 'indigo'), ('IMG_0304', 'grey', 'green')]
+REAL-WORLD bg=auto: 45/47 = 0.957  mean P(correct)=0.738  misses: [('IMG_0292', 'white', 'grey'), ('IMG_0294', 'blue', 'indigo')]
+REAL-WORLD bg=ensemble: 45/47 = 0.957  mean P(correct)=0.738  misses: [('IMG_0292', 'white', 'grey'), ('IMG_0294', 'blue', 'indigo')]

@@ -1,0 +1,3159 @@
+{
+ "checkpoint": "checkpoints/color_v1/best.pt",
+ "val_dominant": {
+  "n": 12808,
+  "dom_acc": 0.8727,
+  "dom_in_primary": 0.8882,
+  "macro_recall": 0.7904,
+  "per_class_recall": {
+   "beige": 0.71,
+   "black": 0.941,
+   "blue": 0.806,
+   "brown": 0.739,
+   "burgundy": 0.934,
+   "coral": 0.625,
+   "cream": 0.737,
+   "gold": 0.877,
+   "green": 0.818,
+   "grey": 0.835,
+   "indigo": 0.486,
+   "khaki": 0.421,
+   "multicolor": 0.889,
+   "navy": 0.849,
+   "olive": 0.627,
+   "orange": 0.763,
+   "pink": 0.878,
+   "purple": 0.75,
+   "red": 0.942,
+   "silver": 0.911,
+   "tan": 0.734,
+   "teal": 1.0,
+   "white": 0.85,
+   "yellow": 0.847
+  },
+  "top_confusions": [
+   "black->grey:113",
+   "white->cream:104",
+   "indigo->blue:76",
+   "black->navy:73",
+   "grey->black:71",
+   "blue->navy:66",
+   "navy->black:65",
+   "blue->indigo:46",
+   "cream->white:45",
+   "navy->blue:36",
+   "black->white:33",
+   "indigo->navy:25",
+   "navy->indigo:24",
+   "white->silver:23",
+   "white->black:21",
+   "white->blue:21",
+   "beige->cream:19",
+   "grey->white:18",
+   "black->green:16",
+   "beige->tan:16"
+  ]
+ },
+ "test_dominant": {
+  "n": 12808,
+  "dom_acc": 0.8658,
+  "dom_in_primary": 0.8822,
+  "macro_recall": 0.7737,
+  "per_class_recall": {
+   "beige": 0.738,
+   "black": 0.942,
+   "blue": 0.809,
+   "brown": 0.675,
+   "burgundy": 0.912,
+   "coral": 0.5,
+   "cream": 0.779,
+   "gold": 0.948,
+   "green": 0.824,
+   "grey": 0.797,
+   "indigo": 0.462,
+   "khaki": 0.456,
+   "multicolor": 0.81,
+   "navy": 0.84,
+   "olive": 0.592,
+   "orange": 0.844,
+   "pink": 0.886,
+   "purple": 0.792,
+   "red": 0.854,
+   "silver": 0.931,
+   "tan": 0.703,
+   "teal": 0.778,
+   "white": 0.839,
+   "yellow": 0.857
+  },
+  "top_confusions": [
+   "white->cream:127",
+   "black->grey:100",
+   "grey->black:92",
+   "indigo->blue:90",
+   "black->navy:66",
+   "cream->white:58",
+   "blue->navy:58",
+   "navy->black:53",
+   "blue->indigo:48",
+   "navy->blue:32",
+   "white->black:30",
+   "black->white:29",
+   "navy->indigo:28",
+   "beige->cream:26",
+   "grey->navy:21",
+   "indigo->navy:20",
+   "grey->cream:17",
+   "black->pink:17",
+   "black->cream:16",
+   "grey->white:16"
+  ]
+ },
+ "test_set": {
+  "set_precision": 0.8178,
+  "set_recall": 0.8717,
+  "set_f1": 0.8439,
+  "set_exact": 0.7534
+ },
+ "realworld": {
+  "never": {
+   "acc": 0.9574,
+   "mean_accept_prob": 0.748,
+   "rows": [
+    {
+     "path": "color_eval/bear_tank.png",
+     "accept": [
+      "cream",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "beige",
+       "confidence": 87.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.959
+    },
+    {
+     "path": "wardrobe_sample/IMG_0280.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 75.6
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.756
+    },
+    {
+     "path": "wardrobe_sample/IMG_0283.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 75.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.758
+    },
+    {
+     "path": "wardrobe_sample/IMG_0284.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 75.8
+      },
+      {
+       "color": "white",
+       "confidence": 62.7
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.758
+    },
+    {
+     "path": "wardrobe_sample/IMG_0285.JPG",
+     "accept": [
+      "grey",
+      "olive",
+      "khaki"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 72.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.76
+    },
+    {
+     "path": "wardrobe_sample/IMG_0286.JPG",
+     "accept": [
+      "grey",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 76.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.79
+    },
+    {
+     "path": "wardrobe_sample/IMG_0287.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "white",
+       "confidence": 54.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.54
+    },
+    {
+     "path": "wardrobe_sample/IMG_0288.JPG",
+     "accept": [
+      "cream",
+      "beige",
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "beige",
+       "confidence": 90.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.932
+    },
+    {
+     "path": "wardrobe_sample/IMG_0289.JPG",
+     "accept": [
+      "black",
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 43.4
+      },
+      {
+       "color": "cream",
+       "confidence": 72.4
+      },
+      {
+       "color": "white",
+       "confidence": 65.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.455
+    },
+    {
+     "path": "wardrobe_sample/IMG_0291.JPG",
+     "accept": [
+      "blue",
+      "navy",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 52.8
+      },
+      {
+       "color": "blue",
+       "confidence": 76.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.906
+    },
+    {
+     "path": "wardrobe_sample/IMG_0292.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 56.5
+      },
+      {
+       "color": "white",
+       "confidence": 60.6
+      }
+     ],
+     "ok": false,
+     "accept_prob": 0.044
+    },
+    {
+     "path": "wardrobe_sample/IMG_0293.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 82.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.829
+    },
+    {
+     "path": "wardrobe_sample/IMG_0294.JPG",
+     "accept": [
+      "blue"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 51.6
+      },
+      {
+       "color": "blue",
+       "confidence": 83.5
+      }
+     ],
+     "ok": false,
+     "accept_prob": 0.407
+    },
+    {
+     "path": "wardrobe_sample/IMG_0295.JPG",
+     "accept": [
+      "navy",
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 53.7
+      },
+      {
+       "color": "black",
+       "confidence": 53.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.781
+    },
+    {
+     "path": "wardrobe_sample/IMG_0297.JPG",
+     "accept": [
+      "khaki",
+      "olive",
+      "grey",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "khaki",
+       "confidence": 48.5
+      },
+      {
+       "color": "grey",
+       "confidence": 52.7
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.714
+    },
+    {
+     "path": "wardrobe_sample/IMG_0298.JPG",
+     "accept": [
+      "navy",
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 83.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.847
+    },
+    {
+     "path": "wardrobe_sample/IMG_0299.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 80.7
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.807
+    },
+    {
+     "path": "wardrobe_sample/IMG_0300.JPG",
+     "accept": [
+      "grey",
+      "cream",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 69.9
+      },
+      {
+       "color": "beige",
+       "confidence": 72.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.885
+    },
+    {
+     "path": "wardrobe_sample/IMG_0301.JPG",
+     "accept": [
+      "blue",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 61.5
+      },
+      {
+       "color": "blue",
+       "confidence": 68.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.847
+    },
+    {
+     "path": "wardrobe_sample/IMG_0302.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 54.2
+      },
+      {
+       "color": "navy",
+       "confidence": 59.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.542
+    },
+    {
+     "path": "wardrobe_sample/IMG_0303.JPG",
+     "accept": [
+      "navy",
+      "blue"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 60.8
+      },
+      {
+       "color": "blue",
+       "confidence": 67.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.892
+    },
+    {
+     "path": "wardrobe_sample/IMG_0304.JPG",
+     "accept": [
+      "grey",
+      "olive",
+      "khaki"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 63.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.688
+    },
+    {
+     "path": "wardrobe_sample/IMG_0305.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 73.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.734
+    },
+    {
+     "path": "wardrobe_sample/IMG_0306.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 71.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.801
+    },
+    {
+     "path": "wardrobe_sample/IMG_0307.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "white",
+       "confidence": 62.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.622
+    },
+    {
+     "path": "wardrobe_sample/IMG_0308.JPG",
+     "accept": [
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 65.5
+      },
+      {
+       "color": "white",
+       "confidence": 89.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.655
+    },
+    {
+     "path": "wardrobe_sample/IMG_0309.JPG",
+     "accept": [
+      "blue",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "blue",
+       "confidence": 57.8
+      },
+      {
+       "color": "indigo",
+       "confidence": 78.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.915
+    },
+    {
+     "path": "wardrobe_sample/IMG_0310.JPG",
+     "accept": [
+      "black",
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 53.7
+      },
+      {
+       "color": "grey",
+       "confidence": 52.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.825
+    },
+    {
+     "path": "wardrobe_sample/IMG_0311.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 85.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.854
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312.png",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 95.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.958
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312_bk.JPG",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 96.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.964
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312_bk_nobg.png",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 95.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.958
+    },
+    {
+     "path": "wardrobe_sample/IMG_0313.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 79.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.79
+    },
+    {
+     "path": "wardrobe_sample/IMG_0314.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 76.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.778
+    },
+    {
+     "path": "wardrobe_sample/IMG_0315.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 76.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.769
+    },
+    {
+     "path": "wardrobe_sample/IMG_0316.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 89.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.899
+    },
+    {
+     "path": "wardrobe_sample/IMG_0317.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 39.5
+      },
+      {
+       "color": "indigo",
+       "confidence": 70.7
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.444
+    },
+    {
+     "path": "wardrobe_sample/IMG_0318.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 70.7
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.707
+    },
+    {
+     "path": "wardrobe_sample/IMG_0319.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 77.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.779
+    },
+    {
+     "path": "wardrobe_sample/IMG_0320.JPG",
+     "accept": [
+      "white",
+      "cream"
+     ],
+     "pred": [
+      {
+       "color": "cream",
+       "confidence": 43.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.541
+    },
+    {
+     "path": "wardrobe_sample/IMG_0321.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 78.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.783
+    },
+    {
+     "path": "wardrobe_sample/IMG_0322.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 77.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.779
+    },
+    {
+     "path": "wardrobe_sample/IMG_0323.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 80.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.801
+    },
+    {
+     "path": "wardrobe_sample/IMG_0324.JPG",
+     "accept": [
+      "orange",
+      "multicolor",
+      "yellow"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 65.2
+      },
+      {
+       "color": "red",
+       "confidence": 71.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.734
+    },
+    {
+     "path": "wardrobe_sample/IMG_0325.JPG",
+     "accept": [
+      "white",
+      "cream"
+     ],
+     "pred": [
+      {
+       "color": "cream",
+       "confidence": 57.5
+      },
+      {
+       "color": "white",
+       "confidence": 65.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.807
+    },
+    {
+     "path": "wardrobe_sample/IMG_0326.JPG",
+     "accept": [
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 76.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.769
+    },
+    {
+     "path": "wardrobe_sample/IMG_0327.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 59.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.595
+    }
+   ]
+  },
+  "always": {
+   "acc": 0.9149,
+   "mean_accept_prob": 0.7286,
+   "rows": [
+    {
+     "path": "color_eval/bear_tank.png",
+     "accept": [
+      "cream",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "beige",
+       "confidence": 88.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.959
+    },
+    {
+     "path": "wardrobe_sample/IMG_0280.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 73.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.731
+    },
+    {
+     "path": "wardrobe_sample/IMG_0283.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 76.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.769
+    },
+    {
+     "path": "wardrobe_sample/IMG_0284.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 55.6
+      },
+      {
+       "color": "white",
+       "confidence": 79.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.556
+    },
+    {
+     "path": "wardrobe_sample/IMG_0285.JPG",
+     "accept": [
+      "grey",
+      "olive",
+      "khaki"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 60.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.647
+    },
+    {
+     "path": "wardrobe_sample/IMG_0286.JPG",
+     "accept": [
+      "grey",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 45.4
+      },
+      {
+       "color": "beige",
+       "confidence": 72.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.692
+    },
+    {
+     "path": "wardrobe_sample/IMG_0287.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "cream",
+       "confidence": 52.1
+      }
+     ],
+     "ok": false,
+     "accept_prob": 0.202
+    },
+    {
+     "path": "wardrobe_sample/IMG_0288.JPG",
+     "accept": [
+      "cream",
+      "beige",
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "beige",
+       "confidence": 89.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.943
+    },
+    {
+     "path": "wardrobe_sample/IMG_0289.JPG",
+     "accept": [
+      "black",
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 54.7
+      },
+      {
+       "color": "cream",
+       "confidence": 68.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.567
+    },
+    {
+     "path": "wardrobe_sample/IMG_0291.JPG",
+     "accept": [
+      "blue",
+      "navy",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 41.0
+      },
+      {
+       "color": "blue",
+       "confidence": 65.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.839
+    },
+    {
+     "path": "wardrobe_sample/IMG_0292.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 44.9
+      }
+     ],
+     "ok": false,
+     "accept_prob": 0.178
+    },
+    {
+     "path": "wardrobe_sample/IMG_0293.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 77.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.771
+    },
+    {
+     "path": "wardrobe_sample/IMG_0294.JPG",
+     "accept": [
+      "blue"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 55.7
+      },
+      {
+       "color": "blue",
+       "confidence": 81.6
+      }
+     ],
+     "ok": false,
+     "accept_prob": 0.375
+    },
+    {
+     "path": "wardrobe_sample/IMG_0295.JPG",
+     "accept": [
+      "navy",
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 49.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.701
+    },
+    {
+     "path": "wardrobe_sample/IMG_0297.JPG",
+     "accept": [
+      "khaki",
+      "olive",
+      "grey",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "khaki",
+       "confidence": 53.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.702
+    },
+    {
+     "path": "wardrobe_sample/IMG_0298.JPG",
+     "accept": [
+      "navy",
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 83.7
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.856
+    },
+    {
+     "path": "wardrobe_sample/IMG_0299.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 46.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.461
+    },
+    {
+     "path": "wardrobe_sample/IMG_0300.JPG",
+     "accept": [
+      "grey",
+      "cream",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "beige",
+       "confidence": 54.2
+      },
+      {
+       "color": "grey",
+       "confidence": 67.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.873
+    },
+    {
+     "path": "wardrobe_sample/IMG_0301.JPG",
+     "accept": [
+      "blue",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 69.7
+      },
+      {
+       "color": "blue",
+       "confidence": 71.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.911
+    },
+    {
+     "path": "wardrobe_sample/IMG_0302.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 78.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.781
+    },
+    {
+     "path": "wardrobe_sample/IMG_0303.JPG",
+     "accept": [
+      "navy",
+      "blue"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 66.3
+      },
+      {
+       "color": "blue",
+       "confidence": 62.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.897
+    },
+    {
+     "path": "wardrobe_sample/IMG_0304.JPG",
+     "accept": [
+      "grey",
+      "olive",
+      "khaki"
+     ],
+     "pred": [
+      {
+       "color": "green",
+       "confidence": 40.4
+      },
+      {
+       "color": "grey",
+       "confidence": 59.1
+      }
+     ],
+     "ok": false,
+     "accept_prob": 0.424
+    },
+    {
+     "path": "wardrobe_sample/IMG_0305.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 75.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.752
+    },
+    {
+     "path": "wardrobe_sample/IMG_0306.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 66.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.785
+    },
+    {
+     "path": "wardrobe_sample/IMG_0307.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "white",
+       "confidence": 70.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.704
+    },
+    {
+     "path": "wardrobe_sample/IMG_0308.JPG",
+     "accept": [
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 60.1
+      },
+      {
+       "color": "white",
+       "confidence": 83.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.601
+    },
+    {
+     "path": "wardrobe_sample/IMG_0309.JPG",
+     "accept": [
+      "blue",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "blue",
+       "confidence": 53.0
+      },
+      {
+       "color": "indigo",
+       "confidence": 81.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.926
+    },
+    {
+     "path": "wardrobe_sample/IMG_0310.JPG",
+     "accept": [
+      "black",
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 49.0
+      },
+      {
+       "color": "grey",
+       "confidence": 58.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.817
+    },
+    {
+     "path": "wardrobe_sample/IMG_0311.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 70.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.703
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312.png",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 95.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.958
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312_bk.JPG",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 95.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.958
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312_bk_nobg.png",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 95.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.958
+    },
+    {
+     "path": "wardrobe_sample/IMG_0313.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 79.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.794
+    },
+    {
+     "path": "wardrobe_sample/IMG_0314.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 75.6
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.765
+    },
+    {
+     "path": "wardrobe_sample/IMG_0315.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 77.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.773
+    },
+    {
+     "path": "wardrobe_sample/IMG_0316.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 89.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.891
+    },
+    {
+     "path": "wardrobe_sample/IMG_0317.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 66.7
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.702
+    },
+    {
+     "path": "wardrobe_sample/IMG_0318.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 73.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.735
+    },
+    {
+     "path": "wardrobe_sample/IMG_0319.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 77.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.771
+    },
+    {
+     "path": "wardrobe_sample/IMG_0320.JPG",
+     "accept": [
+      "white",
+      "cream"
+     ],
+     "pred": [
+      {
+       "color": "cream",
+       "confidence": 41.7
+      },
+      {
+       "color": "silver",
+       "confidence": 82.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.526
+    },
+    {
+     "path": "wardrobe_sample/IMG_0321.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 78.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.78
+    },
+    {
+     "path": "wardrobe_sample/IMG_0322.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 75.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.754
+    },
+    {
+     "path": "wardrobe_sample/IMG_0323.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 78.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.781
+    },
+    {
+     "path": "wardrobe_sample/IMG_0324.JPG",
+     "accept": [
+      "orange",
+      "multicolor",
+      "yellow"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 55.0
+      },
+      {
+       "color": "red",
+       "confidence": 74.6
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.648
+    },
+    {
+     "path": "wardrobe_sample/IMG_0325.JPG",
+     "accept": [
+      "white",
+      "cream"
+     ],
+     "pred": [
+      {
+       "color": "cream",
+       "confidence": 61.0
+      },
+      {
+       "color": "white",
+       "confidence": 67.7
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.893
+    },
+    {
+     "path": "wardrobe_sample/IMG_0326.JPG",
+     "accept": [
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 77.7
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.777
+    },
+    {
+     "path": "wardrobe_sample/IMG_0327.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 65.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.655
+    }
+   ]
+  },
+  "auto": {
+   "acc": 0.9574,
+   "mean_accept_prob": 0.7383,
+   "rows": [
+    {
+     "path": "color_eval/bear_tank.png",
+     "accept": [
+      "cream",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "beige",
+       "confidence": 87.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.959
+    },
+    {
+     "path": "wardrobe_sample/IMG_0280.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 74.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.744
+    },
+    {
+     "path": "wardrobe_sample/IMG_0283.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 76.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.764
+    },
+    {
+     "path": "wardrobe_sample/IMG_0284.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 65.7
+      },
+      {
+       "color": "white",
+       "confidence": 70.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.657
+    },
+    {
+     "path": "wardrobe_sample/IMG_0285.JPG",
+     "accept": [
+      "grey",
+      "olive",
+      "khaki"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 66.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.703
+    },
+    {
+     "path": "wardrobe_sample/IMG_0286.JPG",
+     "accept": [
+      "grey",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 60.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.741
+    },
+    {
+     "path": "wardrobe_sample/IMG_0287.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "white",
+       "confidence": 37.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.371
+    },
+    {
+     "path": "wardrobe_sample/IMG_0288.JPG",
+     "accept": [
+      "cream",
+      "beige",
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "beige",
+       "confidence": 89.6
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.938
+    },
+    {
+     "path": "wardrobe_sample/IMG_0289.JPG",
+     "accept": [
+      "black",
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 49.1
+      },
+      {
+       "color": "cream",
+       "confidence": 70.7
+      },
+      {
+       "color": "white",
+       "confidence": 61.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.511
+    },
+    {
+     "path": "wardrobe_sample/IMG_0291.JPG",
+     "accept": [
+      "blue",
+      "navy",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 46.9
+      },
+      {
+       "color": "blue",
+       "confidence": 70.6
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.872
+    },
+    {
+     "path": "wardrobe_sample/IMG_0292.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 50.7
+      },
+      {
+       "color": "white",
+       "confidence": 60.2
+      }
+     ],
+     "ok": false,
+     "accept_prob": 0.111
+    },
+    {
+     "path": "wardrobe_sample/IMG_0293.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 80.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.8
+    },
+    {
+     "path": "wardrobe_sample/IMG_0294.JPG",
+     "accept": [
+      "blue"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 53.6
+      },
+      {
+       "color": "blue",
+       "confidence": 82.6
+      }
+     ],
+     "ok": false,
+     "accept_prob": 0.391
+    },
+    {
+     "path": "wardrobe_sample/IMG_0295.JPG",
+     "accept": [
+      "navy",
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 37.3
+      },
+      {
+       "color": "black",
+       "confidence": 69.7
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.741
+    },
+    {
+     "path": "wardrobe_sample/IMG_0297.JPG",
+     "accept": [
+      "khaki",
+      "olive",
+      "grey",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "khaki",
+       "confidence": 50.9
+      },
+      {
+       "color": "grey",
+       "confidence": 49.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.708
+    },
+    {
+     "path": "wardrobe_sample/IMG_0298.JPG",
+     "accept": [
+      "navy",
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 83.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.851
+    },
+    {
+     "path": "wardrobe_sample/IMG_0299.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 63.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.634
+    },
+    {
+     "path": "wardrobe_sample/IMG_0300.JPG",
+     "accept": [
+      "grey",
+      "cream",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 46.0
+      },
+      {
+       "color": "beige",
+       "confidence": 82.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.879
+    },
+    {
+     "path": "wardrobe_sample/IMG_0301.JPG",
+     "accept": [
+      "blue",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 65.6
+      },
+      {
+       "color": "blue",
+       "confidence": 70.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.879
+    },
+    {
+     "path": "wardrobe_sample/IMG_0302.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 66.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.662
+    },
+    {
+     "path": "wardrobe_sample/IMG_0303.JPG",
+     "accept": [
+      "navy",
+      "blue"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 63.6
+      },
+      {
+       "color": "blue",
+       "confidence": 64.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.894
+    },
+    {
+     "path": "wardrobe_sample/IMG_0304.JPG",
+     "accept": [
+      "grey",
+      "olive",
+      "khaki"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 44.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.556
+    },
+    {
+     "path": "wardrobe_sample/IMG_0305.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 74.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.743
+    },
+    {
+     "path": "wardrobe_sample/IMG_0306.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 69.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.793
+    },
+    {
+     "path": "wardrobe_sample/IMG_0307.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "white",
+       "confidence": 66.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.663
+    },
+    {
+     "path": "wardrobe_sample/IMG_0308.JPG",
+     "accept": [
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 62.8
+      },
+      {
+       "color": "white",
+       "confidence": 86.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.628
+    },
+    {
+     "path": "wardrobe_sample/IMG_0309.JPG",
+     "accept": [
+      "blue",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "blue",
+       "confidence": 55.4
+      },
+      {
+       "color": "indigo",
+       "confidence": 79.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.921
+    },
+    {
+     "path": "wardrobe_sample/IMG_0310.JPG",
+     "accept": [
+      "black",
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 51.3
+      },
+      {
+       "color": "grey",
+       "confidence": 55.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.821
+    },
+    {
+     "path": "wardrobe_sample/IMG_0311.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 77.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.779
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312.png",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 95.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.958
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312_bk.JPG",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 96.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.961
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312_bk_nobg.png",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 95.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.958
+    },
+    {
+     "path": "wardrobe_sample/IMG_0313.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 79.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.792
+    },
+    {
+     "path": "wardrobe_sample/IMG_0314.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 75.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.772
+    },
+    {
+     "path": "wardrobe_sample/IMG_0315.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 77.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.771
+    },
+    {
+     "path": "wardrobe_sample/IMG_0316.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 89.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.895
+    },
+    {
+     "path": "wardrobe_sample/IMG_0317.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 53.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.573
+    },
+    {
+     "path": "wardrobe_sample/IMG_0318.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 72.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.721
+    },
+    {
+     "path": "wardrobe_sample/IMG_0319.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 77.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.775
+    },
+    {
+     "path": "wardrobe_sample/IMG_0320.JPG",
+     "accept": [
+      "white",
+      "cream"
+     ],
+     "pred": [
+      {
+       "color": "cream",
+       "confidence": 42.6
+      },
+      {
+       "color": "silver",
+       "confidence": 79.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.533
+    },
+    {
+     "path": "wardrobe_sample/IMG_0321.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 78.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.782
+    },
+    {
+     "path": "wardrobe_sample/IMG_0322.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 76.6
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.766
+    },
+    {
+     "path": "wardrobe_sample/IMG_0323.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 79.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.791
+    },
+    {
+     "path": "wardrobe_sample/IMG_0324.JPG",
+     "accept": [
+      "orange",
+      "multicolor",
+      "yellow"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 60.1
+      },
+      {
+       "color": "red",
+       "confidence": 73.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.691
+    },
+    {
+     "path": "wardrobe_sample/IMG_0325.JPG",
+     "accept": [
+      "white",
+      "cream"
+     ],
+     "pred": [
+      {
+       "color": "cream",
+       "confidence": 59.2
+      },
+      {
+       "color": "white",
+       "confidence": 66.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.85
+    },
+    {
+     "path": "wardrobe_sample/IMG_0326.JPG",
+     "accept": [
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 77.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.773
+    },
+    {
+     "path": "wardrobe_sample/IMG_0327.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 62.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.625
+    }
+   ]
+  },
+  "ensemble": {
+   "acc": 0.9574,
+   "mean_accept_prob": 0.7383,
+   "rows": [
+    {
+     "path": "color_eval/bear_tank.png",
+     "accept": [
+      "cream",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "beige",
+       "confidence": 87.6
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.959
+    },
+    {
+     "path": "wardrobe_sample/IMG_0280.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 74.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.744
+    },
+    {
+     "path": "wardrobe_sample/IMG_0283.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 76.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.764
+    },
+    {
+     "path": "wardrobe_sample/IMG_0284.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 65.7
+      },
+      {
+       "color": "white",
+       "confidence": 70.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.657
+    },
+    {
+     "path": "wardrobe_sample/IMG_0285.JPG",
+     "accept": [
+      "grey",
+      "olive",
+      "khaki"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 66.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.703
+    },
+    {
+     "path": "wardrobe_sample/IMG_0286.JPG",
+     "accept": [
+      "grey",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 60.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.741
+    },
+    {
+     "path": "wardrobe_sample/IMG_0287.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "white",
+       "confidence": 37.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.371
+    },
+    {
+     "path": "wardrobe_sample/IMG_0288.JPG",
+     "accept": [
+      "cream",
+      "beige",
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "beige",
+       "confidence": 89.6
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.938
+    },
+    {
+     "path": "wardrobe_sample/IMG_0289.JPG",
+     "accept": [
+      "black",
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 49.1
+      },
+      {
+       "color": "cream",
+       "confidence": 70.7
+      },
+      {
+       "color": "white",
+       "confidence": 61.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.511
+    },
+    {
+     "path": "wardrobe_sample/IMG_0291.JPG",
+     "accept": [
+      "blue",
+      "navy",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 46.9
+      },
+      {
+       "color": "blue",
+       "confidence": 70.6
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.872
+    },
+    {
+     "path": "wardrobe_sample/IMG_0292.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 50.7
+      },
+      {
+       "color": "white",
+       "confidence": 60.2
+      }
+     ],
+     "ok": false,
+     "accept_prob": 0.111
+    },
+    {
+     "path": "wardrobe_sample/IMG_0293.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 80.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.8
+    },
+    {
+     "path": "wardrobe_sample/IMG_0294.JPG",
+     "accept": [
+      "blue"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 53.6
+      },
+      {
+       "color": "blue",
+       "confidence": 82.6
+      }
+     ],
+     "ok": false,
+     "accept_prob": 0.391
+    },
+    {
+     "path": "wardrobe_sample/IMG_0295.JPG",
+     "accept": [
+      "navy",
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 37.3
+      },
+      {
+       "color": "black",
+       "confidence": 69.7
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.741
+    },
+    {
+     "path": "wardrobe_sample/IMG_0297.JPG",
+     "accept": [
+      "khaki",
+      "olive",
+      "grey",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "khaki",
+       "confidence": 50.9
+      },
+      {
+       "color": "grey",
+       "confidence": 49.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.708
+    },
+    {
+     "path": "wardrobe_sample/IMG_0298.JPG",
+     "accept": [
+      "navy",
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 83.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.851
+    },
+    {
+     "path": "wardrobe_sample/IMG_0299.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 63.4
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.634
+    },
+    {
+     "path": "wardrobe_sample/IMG_0300.JPG",
+     "accept": [
+      "grey",
+      "cream",
+      "beige"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 46.0
+      },
+      {
+       "color": "beige",
+       "confidence": 82.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.879
+    },
+    {
+     "path": "wardrobe_sample/IMG_0301.JPG",
+     "accept": [
+      "blue",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "indigo",
+       "confidence": 65.6
+      },
+      {
+       "color": "blue",
+       "confidence": 70.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.879
+    },
+    {
+     "path": "wardrobe_sample/IMG_0302.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 66.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.662
+    },
+    {
+     "path": "wardrobe_sample/IMG_0303.JPG",
+     "accept": [
+      "navy",
+      "blue"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 63.6
+      },
+      {
+       "color": "blue",
+       "confidence": 64.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.894
+    },
+    {
+     "path": "wardrobe_sample/IMG_0304.JPG",
+     "accept": [
+      "grey",
+      "olive",
+      "khaki"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 44.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.556
+    },
+    {
+     "path": "wardrobe_sample/IMG_0305.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 74.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.743
+    },
+    {
+     "path": "wardrobe_sample/IMG_0306.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 69.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.793
+    },
+    {
+     "path": "wardrobe_sample/IMG_0307.JPG",
+     "accept": [
+      "white"
+     ],
+     "pred": [
+      {
+       "color": "white",
+       "confidence": 66.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.663
+    },
+    {
+     "path": "wardrobe_sample/IMG_0308.JPG",
+     "accept": [
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 62.8
+      },
+      {
+       "color": "white",
+       "confidence": 86.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.628
+    },
+    {
+     "path": "wardrobe_sample/IMG_0309.JPG",
+     "accept": [
+      "blue",
+      "indigo"
+     ],
+     "pred": [
+      {
+       "color": "blue",
+       "confidence": 55.4
+      },
+      {
+       "color": "indigo",
+       "confidence": 79.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.921
+    },
+    {
+     "path": "wardrobe_sample/IMG_0310.JPG",
+     "accept": [
+      "black",
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 51.3
+      },
+      {
+       "color": "grey",
+       "confidence": 55.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.821
+    },
+    {
+     "path": "wardrobe_sample/IMG_0311.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 77.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.779
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312.png",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 95.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.958
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312_bk.JPG",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 96.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.961
+    },
+    {
+     "path": "wardrobe_sample/IMG_0312_bk_nobg.png",
+     "accept": [
+      "orange"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 95.8
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.958
+    },
+    {
+     "path": "wardrobe_sample/IMG_0313.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 79.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.792
+    },
+    {
+     "path": "wardrobe_sample/IMG_0314.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 75.9
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.772
+    },
+    {
+     "path": "wardrobe_sample/IMG_0315.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 77.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.771
+    },
+    {
+     "path": "wardrobe_sample/IMG_0316.JPG",
+     "accept": [
+      "grey"
+     ],
+     "pred": [
+      {
+       "color": "grey",
+       "confidence": 89.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.895
+    },
+    {
+     "path": "wardrobe_sample/IMG_0317.JPG",
+     "accept": [
+      "black",
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 53.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.573
+    },
+    {
+     "path": "wardrobe_sample/IMG_0318.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 72.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.721
+    },
+    {
+     "path": "wardrobe_sample/IMG_0319.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 77.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.775
+    },
+    {
+     "path": "wardrobe_sample/IMG_0320.JPG",
+     "accept": [
+      "white",
+      "cream"
+     ],
+     "pred": [
+      {
+       "color": "cream",
+       "confidence": 42.6
+      },
+      {
+       "color": "silver",
+       "confidence": 79.0
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.533
+    },
+    {
+     "path": "wardrobe_sample/IMG_0321.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 78.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.782
+    },
+    {
+     "path": "wardrobe_sample/IMG_0322.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 76.6
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.766
+    },
+    {
+     "path": "wardrobe_sample/IMG_0323.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 79.1
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.791
+    },
+    {
+     "path": "wardrobe_sample/IMG_0324.JPG",
+     "accept": [
+      "orange",
+      "multicolor",
+      "yellow"
+     ],
+     "pred": [
+      {
+       "color": "orange",
+       "confidence": 60.1
+      },
+      {
+       "color": "red",
+       "confidence": 73.2
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.691
+    },
+    {
+     "path": "wardrobe_sample/IMG_0325.JPG",
+     "accept": [
+      "white",
+      "cream"
+     ],
+     "pred": [
+      {
+       "color": "cream",
+       "confidence": 59.2
+      },
+      {
+       "color": "white",
+       "confidence": 66.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.85
+    },
+    {
+     "path": "wardrobe_sample/IMG_0326.JPG",
+     "accept": [
+      "navy"
+     ],
+     "pred": [
+      {
+       "color": "navy",
+       "confidence": 77.3
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.773
+    },
+    {
+     "path": "wardrobe_sample/IMG_0327.JPG",
+     "accept": [
+      "black"
+     ],
+     "pred": [
+      {
+       "color": "black",
+       "confidence": 62.5
+      }
+     ],
+     "ok": true,
+     "accept_prob": 0.625
+    }
+   ]
+  }
+ }
+}

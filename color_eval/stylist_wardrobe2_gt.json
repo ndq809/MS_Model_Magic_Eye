@@ -1,0 +1,1587 @@
+{
+ "_doc": "Hand-labelled colour ground truth for production-style images (garment on a white / off-white background) from the StylistAI backend wardrobe uploads (second user, mostly menswear). 'accept' = every canonical colour counted as a correct top-1 answer (first = best). Labelled visually, ambiguous items checked with the garment's median RGB; shade names follow magic_eye/color_labels.py TERM_MAP (camel→beige, turquoise→teal, chocolate→brown, lime→green, mustard→yellow, rust→orange).",
+ "folder": "D:/Ndq809/Projects/StylistAI_UI_UX/StylistAI_Backend/uploads/676ea2c8-2e1e-48ff-ae70-7d14115a6063/wardrobe",
+ "items": [
+  {
+   "file": "00053ec2-8d5a-4640-9d62-a36d38ba3d7d.png",
+   "n": 1,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "002455c0-47d2-4819-bffe-d6dce13d178c.png",
+   "n": 2,
+   "accept": [
+    "khaki",
+    "beige"
+   ]
+  },
+  {
+   "file": "0209e84e-200b-4bc5-af2c-20f0413ed96a.png",
+   "n": 3,
+   "accept": [
+    "brown",
+    "tan"
+   ]
+  },
+  {
+   "file": "04bc15d9-3a12-4eb0-9bea-65cb388cf14b.png",
+   "n": 4,
+   "accept": [
+    "brown",
+    "tan"
+   ]
+  },
+  {
+   "file": "053f1863-2fd5-4ff4-9bd1-43b955fd338e.png",
+   "n": 5,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "081db0e6-117c-45d4-b5e5-4a5a6433745b.png",
+   "n": 6,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "0a826ad8-801c-41e7-b610-ad08cd8b5057.png",
+   "n": 7,
+   "accept": [
+    "blue"
+   ]
+  },
+  {
+   "file": "0cf9b3e3-2371-4417-b410-f5192e3e05ef.png",
+   "n": 8,
+   "accept": [
+    "multicolor",
+    "blue"
+   ]
+  },
+  {
+   "file": "0dce3ce2-a4b6-4933-9502-413d4b2ca16e.png",
+   "n": 9,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "0e8174dd-11be-4c31-8dfa-05bb5284ce28.png",
+   "n": 10,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "0ec9fea9-56e9-49b8-946c-69a880901d50.png",
+   "n": 11,
+   "accept": [
+    "cream",
+    "white"
+   ]
+  },
+  {
+   "file": "0edc77f9-b53f-4343-b1d3-5f1da9937bcd.png",
+   "n": 12,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "12394281-ecea-4e14-891f-62605c8fc8d7.png",
+   "n": 13,
+   "accept": [
+    "grey",
+    "blue",
+    "navy",
+    "multicolor"
+   ]
+  },
+  {
+   "file": "12fffcac-2b5f-4363-9ecd-9f8c258bd4a8.png",
+   "n": 14,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "13a61e4f-c7da-4da4-abab-36658e300893.png",
+   "n": 15,
+   "accept": [
+    "blue",
+    "indigo"
+   ]
+  },
+  {
+   "file": "154916d6-3f73-4f4c-8f43-a5e038e8e900.png",
+   "n": 16,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "16252e17-3817-4d47-a414-00f3f42e666c.png",
+   "n": 17,
+   "accept": [
+    "beige",
+    "cream"
+   ]
+  },
+  {
+   "file": "178e2949-ceea-40d3-b420-27be26cbd22a.png",
+   "n": 18,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "179cdf47-f416-462c-81ab-1e4c38a93f23.png",
+   "n": 19,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "190996aa-d64e-4c59-8d2a-9a355c85fe6f.png",
+   "n": 20,
+   "accept": [
+    "navy",
+    "blue"
+   ]
+  },
+  {
+   "file": "1a2e7abe-7a1a-464f-9379-302421abd11b.png",
+   "n": 21,
+   "accept": [
+    "tan",
+    "brown"
+   ]
+  },
+  {
+   "file": "1a943234-0a95-4a22-b606-087fa187e191.png",
+   "n": 22,
+   "accept": [
+    "silver"
+   ]
+  },
+  {
+   "file": "1e007a53-2663-4554-84b3-a010ac6609fa.png",
+   "n": 23,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "1f60bb3f-02fd-4dde-97b6-fac287f0a916.png",
+   "n": 24,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "1f7b56d4-6c0f-49ca-a52b-b9cff3236842.png",
+   "n": 25,
+   "accept": [
+    "white"
+   ]
+  },
+  {
+   "file": "1f8f10e8-a221-480d-bd26-4b610c1d70e5.png",
+   "n": 26,
+   "accept": [
+    "black",
+    "grey"
+   ]
+  },
+  {
+   "file": "20281162-ef4c-45ee-97c0-13c0ae12b159.png",
+   "n": 27,
+   "accept": [
+    "white"
+   ]
+  },
+  {
+   "file": "20c0fef0-fbbd-4d53-a17f-05182cab31da.png",
+   "n": 28,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "210eed63-f7e2-4e45-a6b0-69b17f363263.png",
+   "n": 29,
+   "accept": [
+    "navy",
+    "grey",
+    "blue",
+    "multicolor"
+   ]
+  },
+  {
+   "file": "22d9dc53-62f7-4621-91c9-1e4d45373787.png",
+   "n": 30,
+   "accept": [
+    "black",
+    "white"
+   ]
+  },
+  {
+   "file": "23cad217-4b70-47df-94ca-c9e279bc84e1.png",
+   "n": 31,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "24e9b7bf-722c-4006-a7a0-cd9a18444573.png",
+   "n": 32,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "2516d3c8-852c-4ea8-98e1-d025d7ce5048.png",
+   "n": 33,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "258e2a30-f89c-42c5-b26a-6441d76f6933.png",
+   "n": 34,
+   "accept": [
+    "navy",
+    "blue"
+   ]
+  },
+  {
+   "file": "25b82ce5-1364-4b1e-8818-ab3f65a9cd67.png",
+   "n": 35,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "25d751cc-0430-4f3d-a7d7-813c88cdede9.png",
+   "n": 36,
+   "accept": [
+    "blue"
+   ]
+  },
+  {
+   "file": "26707799-53f3-4bb5-b085-00eae624c186.png",
+   "n": 37,
+   "accept": [
+    "white"
+   ]
+  },
+  {
+   "file": "27a3fccb-7982-40a5-b2fe-8c452b798878.png",
+   "n": 38,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "28359968-3c95-420a-aeae-956bfd6ce567.png",
+   "n": 39,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "2a5051ab-cac2-4935-b8b9-7bad6ebaf220.png",
+   "n": 40,
+   "accept": [
+    "burgundy"
+   ]
+  },
+  {
+   "file": "2af3102a-05f8-4151-be02-1b0f0e86886b.png",
+   "n": 41,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "2b7dcdee-3fad-41b6-8288-85a64e7adc62.png",
+   "n": 42,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "2ba053f9-c4ee-444a-bc87-405d13d4dcc1.png",
+   "n": 43,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "2dc57949-46e9-4863-be15-c5eee1249bb0.png",
+   "n": 44,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "2e6cc622-2b34-4568-99c1-1063c519517f.png",
+   "n": 45,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "309514de-9c4b-47ee-ae84-b87e277a13d6.png",
+   "n": 46,
+   "accept": [
+    "silver",
+    "grey"
+   ]
+  },
+  {
+   "file": "316bc22f-dcf5-42dd-a575-3f39b10f3272.png",
+   "n": 47,
+   "accept": [
+    "blue"
+   ]
+  },
+  {
+   "file": "378bda0a-3100-4134-9d0a-a11514b1223a.png",
+   "n": 48,
+   "accept": [
+    "green",
+    "teal"
+   ]
+  },
+  {
+   "file": "37b8c263-55f1-465d-87c1-d911190dde3e.png",
+   "n": 49,
+   "accept": [
+    "burgundy",
+    "red"
+   ]
+  },
+  {
+   "file": "38300fa9-9ae7-44dd-a98c-5d8ca1a96ac0.png",
+   "n": 50,
+   "accept": [
+    "blue",
+    "indigo",
+    "navy"
+   ]
+  },
+  {
+   "file": "38a46e4c-e614-4e15-bab5-e9de0ee432b8.png",
+   "n": 51,
+   "accept": [
+    "beige",
+    "tan"
+   ]
+  },
+  {
+   "file": "39c8800a-d94a-4ca5-9773-5030dafe0854.png",
+   "n": 52,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "3a6bc236-e60a-403d-8fb4-e41ec64a32e3.png",
+   "n": 53,
+   "accept": [
+    "orange"
+   ]
+  },
+  {
+   "file": "3c0c6a50-510e-405e-964e-3b241b24d8b4.png",
+   "n": 54,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "3d1fcdba-6c33-4003-b803-9cf8a00203eb.png",
+   "n": 55,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "3dd7430e-1afc-4fb7-90a2-57b85f2dc047.png",
+   "n": 56,
+   "accept": [
+    "beige",
+    "tan",
+    "khaki"
+   ]
+  },
+  {
+   "file": "3f077a24-ad1d-4e6c-89a9-ec65588f9323.png",
+   "n": 57,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "3f07e09a-5c81-4ea1-a835-0258362495cd.png",
+   "n": 58,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "4036ca75-27ad-4a48-bbe8-0f2deb7c8361.png",
+   "n": 59,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "4173a562-38ec-4c72-a2e1-c167c96a5ef2.png",
+   "n": 60,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "419bf713-402c-4e05-9683-4746199ffbe2.png",
+   "n": 61,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "41bc0d9f-990d-4cd1-a9b8-ed28385861aa.png",
+   "n": 62,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "43325dff-869f-4d81-a1d4-3a4c9d26ab6d.png",
+   "n": 63,
+   "accept": [
+    "navy",
+    "blue",
+    "indigo"
+   ]
+  },
+  {
+   "file": "43723bbe-3c31-46ef-ab50-e4b5b9fb9667.png",
+   "n": 64,
+   "accept": [
+    "burgundy"
+   ]
+  },
+  {
+   "file": "4420fcd6-a1bf-4961-9f12-3d10e44ce781.png",
+   "n": 65,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "45a0e17a-50b0-48a6-aedb-df5d874e0c37.png",
+   "n": 66,
+   "accept": [
+    "silver"
+   ]
+  },
+  {
+   "file": "45faf337-0f0b-47f9-8191-a308351c9017.png",
+   "n": 67,
+   "accept": [
+    "beige",
+    "cream"
+   ]
+  },
+  {
+   "file": "49e34548-6080-4d03-b2ce-d0d8bb7eacb3.png",
+   "n": 68,
+   "accept": [
+    "gold",
+    "brown"
+   ]
+  },
+  {
+   "file": "4b9af98d-748b-4f7b-9ad7-e320d3477476.png",
+   "n": 69,
+   "accept": [
+    "purple"
+   ]
+  },
+  {
+   "file": "4c97aeae-417f-4eef-a31c-bdb5d8707387.png",
+   "n": 70,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "4ed9fc99-2574-441b-854a-2983e583f2fd.png",
+   "n": 71,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "4ee16a57-cbf1-4b5e-82c5-6ae6a68227a6.png",
+   "n": 72,
+   "accept": [
+    "blue"
+   ]
+  },
+  {
+   "file": "4fd4b06b-9481-4bda-a69b-3b8961d88b16.png",
+   "n": 73,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "5071ca22-1b28-4862-9b6f-fa36efe22ae1.png",
+   "n": 74,
+   "accept": [
+    "white",
+    "red"
+   ]
+  },
+  {
+   "file": "51560aaf-d046-4e90-b27c-329eae599331.png",
+   "n": 75,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "5171761f-6340-417c-a5cc-2f9fe7c383b4.png",
+   "n": 76,
+   "accept": [
+    "brown",
+    "burgundy"
+   ]
+  },
+  {
+   "file": "534a92d6-ba8a-45ec-885a-c5776a5f55e7.png",
+   "n": 77,
+   "accept": [
+    "silver",
+    "black"
+   ]
+  },
+  {
+   "file": "5541f7cd-4899-4f51-864b-fab68641efcd.png",
+   "n": 78,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "554f6798-f91b-40a0-84fb-f2a0afb74236.png",
+   "n": 79,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "55c59113-14c0-4f55-8924-afcecbc9425b.png",
+   "n": 80,
+   "accept": [
+    "olive",
+    "green",
+    "khaki"
+   ]
+  },
+  {
+   "file": "56115b2a-eb26-471a-9f71-7cee59dae719.png",
+   "n": 81,
+   "accept": [
+    "green"
+   ]
+  },
+  {
+   "file": "56e78a9c-32f3-4063-9097-4bc7bb541d41.png",
+   "n": 82,
+   "accept": [
+    "navy",
+    "blue"
+   ]
+  },
+  {
+   "file": "570ade88-a821-4c05-952d-3c340d9cd93a.png",
+   "n": 83,
+   "accept": [
+    "white"
+   ]
+  },
+  {
+   "file": "57193100-9842-47ee-889b-4fb44dfa98ce.png",
+   "n": 84,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "58dd95b3-d3c0-4773-9368-768e61e957aa.png",
+   "n": 85,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "59e5c1f6-9fff-471a-aaa6-bbcf7dec0eca.png",
+   "n": 86,
+   "accept": [
+    "tan",
+    "beige",
+    "brown"
+   ]
+  },
+  {
+   "file": "5b7c8bdd-e8a5-48a7-94e0-2b5bf30a67f2.png",
+   "n": 87,
+   "accept": [
+    "red"
+   ]
+  },
+  {
+   "file": "5c4fc22f-1841-4361-8a2d-114bcdfb4fe6.png",
+   "n": 88,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "5c590fa9-1f52-4268-a11c-90e0bb754de3.png",
+   "n": 89,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "5d666468-7382-4ce5-aebc-b39deaf11c77.png",
+   "n": 90,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "5e7a464c-023c-49d5-acf8-5a6d43a12969.png",
+   "n": 91,
+   "accept": [
+    "white"
+   ]
+  },
+  {
+   "file": "6003c9c9-2d8c-4ab0-8909-98d780d85695.png",
+   "n": 92,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "60cd8481-8ac7-47ba-ac91-b95a503dd9da.png",
+   "n": 93,
+   "accept": [
+    "blue",
+    "indigo"
+   ]
+  },
+  {
+   "file": "62b55fa3-61c7-404b-b47c-12957bd90cb1.png",
+   "n": 94,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "63efb3bb-cc6c-41da-bc26-d4e2610982a8.png",
+   "n": 95,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "65fdea6e-b1b4-45ae-8fe0-011dccfc44db.png",
+   "n": 96,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "6616717d-c17e-4977-baa8-542dd9dc4fee.png",
+   "n": 97,
+   "accept": [
+    "indigo",
+    "blue",
+    "navy"
+   ]
+  },
+  {
+   "file": "67598875-d566-4362-be3c-6f6d79be8fe8.png",
+   "n": 98,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "6a6f67d2-f8e7-45f6-8779-5756b8d66f03.png",
+   "n": 99,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "6ac0a56a-4980-4aa6-b1a6-a112e8bfd7d7.png",
+   "n": 100,
+   "accept": [
+    "silver",
+    "black"
+   ]
+  },
+  {
+   "file": "6b9ae065-3bc0-443e-b83e-b82708d01d6e.png",
+   "n": 101,
+   "accept": [
+    "yellow",
+    "gold"
+   ]
+  },
+  {
+   "file": "6c5c53dd-1c77-41b7-800f-23f368393f1c.png",
+   "n": 102,
+   "accept": [
+    "blue",
+    "white"
+   ]
+  },
+  {
+   "file": "6cf4f3da-5149-4196-a8db-0ec9af171347.png",
+   "n": 103,
+   "accept": [
+    "navy",
+    "blue"
+   ]
+  },
+  {
+   "file": "6d178a3a-e20a-4f42-a935-7df3341e55c2.png",
+   "n": 104,
+   "accept": [
+    "gold"
+   ]
+  },
+  {
+   "file": "6fd6ff20-e4c2-4b28-b148-0319273ec9cc.png",
+   "n": 105,
+   "accept": [
+    "khaki",
+    "beige",
+    "tan"
+   ]
+  },
+  {
+   "file": "766ccd33-1173-4967-8081-19519002a7cf.png",
+   "n": 106,
+   "accept": [
+    "brown",
+    "tan"
+   ]
+  },
+  {
+   "file": "7afe9959-7047-4d0e-876c-7972a7e68db4.png",
+   "n": 107,
+   "accept": [
+    "cream",
+    "beige",
+    "white"
+   ]
+  },
+  {
+   "file": "7caadfd1-ec80-4150-95fe-c2f51c062a95.png",
+   "n": 108,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "7cdf37a4-b941-4be7-ae1f-147bd90d9ab1.png",
+   "n": 109,
+   "accept": [
+    "blue",
+    "navy"
+   ]
+  },
+  {
+   "file": "7de70599-707c-4a89-b50d-db65f6193e17.png",
+   "n": 110,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "7e4e4a35-9031-4204-bff9-a40bee2ba81b.png",
+   "n": 111,
+   "accept": [
+    "multicolor",
+    "blue",
+    "purple"
+   ]
+  },
+  {
+   "file": "7efb9f16-16d8-4325-bc8c-823cadd8d68e.png",
+   "n": 112,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "804aa2f6-9258-460f-aa88-1ff4a313a543.png",
+   "n": 113,
+   "accept": [
+    "navy",
+    "multicolor",
+    "red"
+   ]
+  },
+  {
+   "file": "80e6cb59-9d3b-40dd-b2f3-563ac3c7a6ee.png",
+   "n": 114,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "82bab9ed-49b9-4f1d-972f-9a9ecc7f470b.png",
+   "n": 115,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "84f3e2f9-8d4a-4b83-803f-4ed948579655.png",
+   "n": 116,
+   "accept": [
+    "white"
+   ]
+  },
+  {
+   "file": "86d3046c-37ec-46c7-95b0-8d6ef354d318.png",
+   "n": 117,
+   "accept": [
+    "navy",
+    "white"
+   ]
+  },
+  {
+   "file": "890e6dab-6886-4077-8782-1f6ba5be8189.png",
+   "n": 118,
+   "accept": [
+    "beige",
+    "cream",
+    "multicolor"
+   ]
+  },
+  {
+   "file": "8b261e2f-e022-4f91-9924-db642db2f919.png",
+   "n": 119,
+   "accept": [
+    "black",
+    "white"
+   ]
+  },
+  {
+   "file": "8c2be3c9-7f44-4d40-b9fc-035e6537d5d7.png",
+   "n": 120,
+   "accept": [
+    "white",
+    "cream"
+   ]
+  },
+  {
+   "file": "8c5bea45-aa25-45d7-81a4-d2d138591f9b.png",
+   "n": 121,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "8cc160bd-1da8-472e-986d-137a57386640.png",
+   "n": 122,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "8e7a3167-47ef-45b2-a761-460a2a5399ea.png",
+   "n": 123,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "96959369-1f79-4425-a42e-11af59cb07b9.png",
+   "n": 124,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "9aaa9e02-13a8-43ca-b6b7-c369196b7e82.png",
+   "n": 125,
+   "accept": [
+    "silver"
+   ]
+  },
+  {
+   "file": "9b626e0e-7ea8-4d2b-8d44-4622a3aa38f3.png",
+   "n": 126,
+   "accept": [
+    "beige",
+    "cream"
+   ]
+  },
+  {
+   "file": "9c8eafb5-3367-4bc2-950e-06924fb7bfd2.png",
+   "n": 127,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "9d5da9c6-0914-458d-a008-a5d53e84e946.png",
+   "n": 128,
+   "accept": [
+    "beige",
+    "khaki",
+    "cream"
+   ]
+  },
+  {
+   "file": "9e4d3abd-0d95-47b7-a445-7e871148473a.png",
+   "n": 129,
+   "accept": [
+    "tan",
+    "brown",
+    "beige"
+   ]
+  },
+  {
+   "file": "a200b7e4-b9f5-4ff4-8182-c96023a0d42d.png",
+   "n": 130,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "a60dbfad-7a33-419a-b3e1-8f50541a32d8.png",
+   "n": 131,
+   "accept": [
+    "tan"
+   ]
+  },
+  {
+   "file": "a61724a5-591a-40a0-83c6-849055b02f12.png",
+   "n": 132,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "aa57e8f1-53c3-46f0-8943-85aeb3706dd9.png",
+   "n": 133,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "ac121c23-95d4-403c-a5de-e5a1b4879152.png",
+   "n": 134,
+   "accept": [
+    "cream",
+    "beige",
+    "white"
+   ]
+  },
+  {
+   "file": "ac584433-b513-4cfc-b0ca-8e06b50fc66e.png",
+   "n": 135,
+   "accept": [
+    "black",
+    "white"
+   ]
+  },
+  {
+   "file": "afe05ee4-0db9-44fc-8b3c-ee84e4a97e8b.png",
+   "n": 136,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "b0ff7f55-02e5-42fb-b087-cd635ba2117f.png",
+   "n": 137,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "b2688b02-83dc-455f-a838-a7fe82e646a6.png",
+   "n": 138,
+   "accept": [
+    "beige",
+    "tan",
+    "brown"
+   ]
+  },
+  {
+   "file": "b3e612bd-2b50-43f6-8f2d-80b9bb02a4d8.png",
+   "n": 139,
+   "accept": [
+    "olive",
+    "green",
+    "khaki"
+   ]
+  },
+  {
+   "file": "b5105d23-bd8f-40c0-a70c-3b9ee90e9ad4.png",
+   "n": 140,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "b517002b-247d-4c5e-9810-32ac65d0a8fe.png",
+   "n": 141,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "b5b8380c-3ad3-4775-bb28-a3e91e3821ab.png",
+   "n": 142,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "b720b461-c53c-47cd-91d6-c4f5aa5dc262.png",
+   "n": 143,
+   "accept": [
+    "beige",
+    "tan",
+    "khaki"
+   ]
+  },
+  {
+   "file": "b7b7fbfa-4dfc-4dcc-a43a-def93b6aa9c5.png",
+   "n": 144,
+   "accept": [
+    "burgundy"
+   ]
+  },
+  {
+   "file": "b89afe88-4818-44f6-b0e1-e3f9763f5b00.png",
+   "n": 145,
+   "accept": [
+    "olive",
+    "green",
+    "khaki"
+   ]
+  },
+  {
+   "file": "ba79a471-3f84-4924-85cb-ec806fd3c9d1.png",
+   "n": 146,
+   "accept": [
+    "olive",
+    "green",
+    "khaki"
+   ]
+  },
+  {
+   "file": "bf86ce15-f09a-45b4-a481-b036c22d4652.png",
+   "n": 147,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "bf92ea0f-709d-4372-8cc0-3494b61738cc.png",
+   "n": 148,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "bf96bfb9-bda2-40cd-bf90-d2e1af872689.png",
+   "n": 149,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "bfeb1d3e-e479-4296-b594-ff4228e9db6e.png",
+   "n": 150,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "c2177b3d-8cd0-4f6f-a314-4dc409d608de.png",
+   "n": 151,
+   "accept": [
+    "white"
+   ]
+  },
+  {
+   "file": "c2efbb41-6610-4d4a-b7b5-ab8b996944ed.png",
+   "n": 152,
+   "accept": [
+    "red",
+    "multicolor",
+    "green"
+   ]
+  },
+  {
+   "file": "c4654ef4-7158-4d05-952f-404d012c182a.png",
+   "n": 153,
+   "accept": [
+    "brown",
+    "multicolor",
+    "tan",
+    "gold"
+   ]
+  },
+  {
+   "file": "c4e100ab-1ee8-4183-a5c5-e4bf86a33a75.png",
+   "n": 154,
+   "accept": [
+    "navy",
+    "blue"
+   ]
+  },
+  {
+   "file": "c6ae877d-9813-4070-9dae-650457b60810.png",
+   "n": 155,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "c73f8c07-e073-4566-baae-c78eaa52b849.png",
+   "n": 156,
+   "accept": [
+    "pink"
+   ]
+  },
+  {
+   "file": "c957c1cd-726c-43ab-8e01-fc21d7068b8a.png",
+   "n": 157,
+   "accept": [
+    "beige",
+    "khaki"
+   ]
+  },
+  {
+   "file": "c96ac157-fc54-4f06-9bfc-7fe5c87fd68c.png",
+   "n": 158,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "ca0c260d-3427-4458-b82b-04cae98fbb50.png",
+   "n": 159,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "cb87e3f3-d156-4eff-92ad-4158df71abad.png",
+   "n": 160,
+   "accept": [
+    "blue"
+   ]
+  },
+  {
+   "file": "cd149357-d9e0-4d50-a691-49bf04bbbca0.png",
+   "n": 161,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "cf93ebe2-0d91-4110-a368-fbc199e79c55.png",
+   "n": 162,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "d0e1575a-7383-4487-a013-282932787ef6.png",
+   "n": 163,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "d4440098-4d55-484b-ba13-b264e5064ac3.png",
+   "n": 164,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "d52bde39-5022-4dfb-aa7a-b41d83537885.png",
+   "n": 165,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "d602b68a-1edb-4122-ab71-8852e63b3e22.png",
+   "n": 166,
+   "accept": [
+    "brown",
+    "tan"
+   ]
+  },
+  {
+   "file": "d6944342-3aff-4bec-b6ae-8fb7cb98a8eb.png",
+   "n": 167,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "d6c00816-58d4-45e0-95e7-7c3e69dcf82f.png",
+   "n": 168,
+   "accept": [
+    "beige",
+    "cream"
+   ]
+  },
+  {
+   "file": "d828a00e-e769-4c44-8d55-e2b365aa886b.png",
+   "n": 169,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "dd3d59a5-e2c1-4b24-9347-fa101a8b8d96.png",
+   "n": 170,
+   "accept": [
+    "white"
+   ]
+  },
+  {
+   "file": "dd64f951-8e05-40e6-aafa-46a5548e0d03.png",
+   "n": 171,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "de115641-64de-4c60-b732-f8328fbe667d.png",
+   "n": 172,
+   "accept": [
+    "beige",
+    "khaki"
+   ]
+  },
+  {
+   "file": "de2aa778-7356-4928-9b7f-dc6b62045f3a.png",
+   "n": 173,
+   "accept": [
+    "beige",
+    "tan",
+    "brown"
+   ]
+  },
+  {
+   "file": "de637c79-127a-4204-91bb-c5d0d7169591.png",
+   "n": 174,
+   "accept": [
+    "beige",
+    "tan",
+    "brown"
+   ]
+  },
+  {
+   "file": "dfb9411e-1b49-46bc-a11a-aec100bd205b.png",
+   "n": 175,
+   "accept": [
+    "blue",
+    "indigo",
+    "navy"
+   ]
+  },
+  {
+   "file": "dff6807e-cb27-4291-acea-eb4ed42c058e.png",
+   "n": 176,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "e2fa4232-add9-4969-9b70-c312b9d7ad69.png",
+   "n": 177,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "e33a833d-a90b-403b-a092-346ec1d5b1c6.png",
+   "n": 178,
+   "accept": [
+    "orange",
+    "brown",
+    "red"
+   ]
+  },
+  {
+   "file": "e38c54fe-b5b8-4956-b198-b7831514605c.png",
+   "n": 179,
+   "accept": [
+    "blue"
+   ]
+  },
+  {
+   "file": "e44e825d-ba0c-4d91-a851-417051b81ff7.png",
+   "n": 180,
+   "accept": [
+    "blue"
+   ]
+  },
+  {
+   "file": "e61a26bc-7fca-4f62-8f31-340593db6c48.png",
+   "n": 181,
+   "accept": [
+    "blue"
+   ]
+  },
+  {
+   "file": "e64e542b-a858-4241-bb80-a876e9dc0c3a.png",
+   "n": 182,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "e7598739-ce00-4ee3-9743-c38e07f72a28.png",
+   "n": 183,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "e7d03142-95a0-4c57-aba6-387e71bfa1bc.png",
+   "n": 184,
+   "accept": [
+    "navy",
+    "blue"
+   ]
+  },
+  {
+   "file": "e7dff663-e7aa-43ae-aaf0-7a75ae67eafa.png",
+   "n": 185,
+   "accept": [
+    "multicolor",
+    "navy",
+    "green",
+    "blue",
+    "teal"
+   ]
+  },
+  {
+   "file": "e8680852-adce-4861-b60e-3f2b835432f6.png",
+   "n": 186,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "e8910d59-d27a-417f-b47b-844c4beee46a.png",
+   "n": 187,
+   "accept": [
+    "gold"
+   ]
+  },
+  {
+   "file": "e8bb6a42-2094-46ca-b8a4-df5534c605b1.png",
+   "n": 188,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "e8e5f5cc-ae46-446a-981a-7c50e9bf26d5.png",
+   "n": 189,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "ea5d5686-6b46-4e51-b04e-23751123a4e6.png",
+   "n": 190,
+   "accept": [
+    "olive",
+    "green",
+    "khaki"
+   ]
+  },
+  {
+   "file": "eb18d350-8542-4a31-8ae2-48d8c7eceba9.png",
+   "n": 191,
+   "accept": [
+    "gold",
+    "green"
+   ]
+  },
+  {
+   "file": "eb7fbd2f-d662-4aa9-a66f-570ee7a34047.png",
+   "n": 192,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "ecd7520f-c0f3-4e9b-9a59-6d672048ec68.png",
+   "n": 193,
+   "accept": [
+    "silver"
+   ]
+  },
+  {
+   "file": "ecf5c3b7-42c9-477d-a99e-165c48ca1fdf.png",
+   "n": 194,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "ed2fb252-91af-404c-a8fb-1d5fb5848573.png",
+   "n": 195,
+   "accept": [
+    "navy"
+   ]
+  },
+  {
+   "file": "f019f3c6-171d-43d1-9b53-ef87e4d43a42.png",
+   "n": 196,
+   "accept": [
+    "silver",
+    "blue"
+   ]
+  },
+  {
+   "file": "f07432f5-afe4-4239-90f7-758544c6027f.png",
+   "n": 197,
+   "accept": [
+    "olive",
+    "green",
+    "khaki"
+   ]
+  },
+  {
+   "file": "f447f89e-d8bd-4360-8ef3-d70ae3aa00ad.png",
+   "n": 198,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "f5a41e23-5411-47d4-914c-b7cde28790f8.png",
+   "n": 199,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "f7b8b0d9-3fac-4240-9fba-4423a3229af3.png",
+   "n": 200,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "f87e04f5-3e70-4a61-8b75-c61cc0265438.png",
+   "n": 201,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "f8878915-6c9b-4e94-b178-c27f0d9899ff.png",
+   "n": 202,
+   "accept": [
+    "tan",
+    "yellow",
+    "beige",
+    "gold"
+   ]
+  },
+  {
+   "file": "f8f4c460-556a-44b5-9c42-ee5f8361ba6f.png",
+   "n": 203,
+   "accept": [
+    "green"
+   ]
+  },
+  {
+   "file": "f90cce97-cdd2-4f1f-8c1f-440b1d60cc72.png",
+   "n": 204,
+   "accept": [
+    "burgundy"
+   ]
+  },
+  {
+   "file": "fb936694-fbe0-43c6-8812-bd3c1ac1281d.png",
+   "n": 205,
+   "accept": [
+    "grey"
+   ]
+  },
+  {
+   "file": "fc5a34a2-13c5-4066-9713-ed7c155073bc.png",
+   "n": 206,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "fc92f855-5729-4bf8-973a-5f0e2266f0ab.png",
+   "n": 207,
+   "accept": [
+    "teal",
+    "multicolor"
+   ]
+  },
+  {
+   "file": "fe4b9b7e-21a7-43ec-845c-d4aa4abd090c.png",
+   "n": 208,
+   "accept": [
+    "brown"
+   ]
+  },
+  {
+   "file": "ff9447f5-7936-40a1-9581-078626b553be.png",
+   "n": 209,
+   "accept": [
+    "black"
+   ]
+  },
+  {
+   "file": "ffe61c87-0601-4cf2-a8e0-34143e2b6935.png",
+   "n": 210,
+   "accept": [
+    "black"
+   ]
+  }
+ ]
+}
