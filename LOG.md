@@ -6889,3 +6889,11 @@ Hand-labelled → `color_eval/stylist_wardrobe2_gt.json` (ambiguous items checke
 5-view TTA: fixes 2 / breaks 0 on folder 2, fixes 0 / breaks 4 on folder 1 → tied overall; keep flip (2 instead of 5 model passes).
 v3 flip misses on folder 2: #32 navy beanie (17,32,66) → blue, #89 dark-brown briefcase (48,37,36) → burgundy, #99 near-black gloves (14,14,19) → navy, #116 white silk pocket square → silver, #149 navy duffel (40,46,65) → blue, #207 turquoise shirt (60,173,181) → blue (teal 2nd).
 Recurring production error groups (both folders): saturated navy → blue, dark brown → burgundy, turquoise → blue, glossy white → silver. Too few cases (2 each) to calibrate per-class biases reliably; candidates for targeted data / calibration once more production labels exist.
+
+## Deployed to qie-outfit-comfyui-server (2026-12-07)
+
+`D:\Ndq809\Projects\qie-outfit-comfyui-server` (stage 4 "classify" of the outfit-extraction pipeline) now takes colour from ColorNet instead of the Phase 2 head:
+- `scripts/export_magic_eye_bundle.py --parts color` → `models/magic_eye/color.pt` (fp16, 189 MB, LFS) + `color_thresholds.json`; ColorNet code vendored (`color_model.py`, `color_predictor.py` verbatim, `color_data.py` = the 5 inference helpers).
+- `wardrobe_classifier.py`: ColorNet colours in the records and as Phase 3's colour input (cream → white); `--legacy-color` keeps the old head for comparison; rembg optional (crops are on a flat background → never used).
+- Check on the 418 production GT images: bundle fp16 = upstream fp32 = 407/418, colour lists identical, max |ΔP| 0.15 pts; without rembg also 407/418.
+- Cost (GTX 1660 SUPER, 4 crops warm): GPU 0.10 → 0.26 s, CPU 0.27 → 0.87 s, VRAM weights 417 → 795 MB.
